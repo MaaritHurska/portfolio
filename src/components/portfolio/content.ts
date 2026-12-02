@@ -1,10 +1,66 @@
 export const jobTitles = [
-  "IT-tuki",
-  "Testiautomaatio",
-  "Web-kehittäjä",
+  "testiautomaatio",
+  "web-kehitys",
   "AI-työkalut",
-  "Pelinkehittäjä",
+  "pelisuunnittelu",
 ] as const;
+
+// Words wrapped in *asterisks* are rendered as italic serif emphasis.
+export const hero = {
+  label: "Hei, olen",
+  firstName: "Maarit",
+  lastName: "Hurskainen",
+  tagline: "Koodaan, testaan ja rakennan — ja välillä teen *muutakin*.",
+  primaryCta: "Katso projektit",
+  secondaryCta: "Tutustu minuun",
+} as const;
+
+export const about = {
+  label: "Minusta",
+  heading: "Luova ihminen,\njoka sattuu\n*koodaamaan*",
+  paragraphs: [
+    "Olen vastavalmistunut ICT-alan osaaja Suomesta. Pidän siitä, kun asiat toimivat — ja siitä, kun saan selvittää, *miksi* ne eivät toimi. Teen IT-tukea, testiautomaatiota ja web-kehitystä, ja rakennan omia pelejä.",
+    "Koodin ulkopuolella valokuvaan, maalaan akvarelleilla ja pelaan shakkia. Uskon, että sama *uteliaisuus* ja kärsivällisyys näkyy kaikessa mitä teen.",
+  ],
+  english:
+    "In English: I'm a Finnish ICT graduate who codes, tests and builds — and paints, photographs and plays chess in between.",
+  badge: "Valmistunut 2026",
+  photoAlt: "Maarit Hurskainen",
+} as const;
+
+export const sectionCopy = {
+  skills: {
+    label: "Taidot",
+    title: "Mitä *osaan*",
+    intro: "Ei prosenttipalkkeja — vain asioita, joita oikeasti käytän.",
+  },
+  ai: {
+    label: "Tekoälyosaaminen",
+    title: "Tekoäly on työkalu — ei *taikatemppu*",
+    intro: "Käytän tekoälyä käytännön työssä joka päivä. Tässä mitä se tarkoittaa minulle.",
+  },
+  timeline: {
+    label: "Polku",
+    title: "Opinnot ja *kokemus*",
+    education: "Opinnot",
+    work: "Työ",
+  },
+  projects: {
+    label: "Projektit",
+    title: "Asioita, joita olen *rakentanut*",
+    intro: "Sovelluksia, pelejä ja verkkosivuja — osa työksi, osa ilosta.",
+    open: "Avaa",
+  },
+  contact: {
+    label: "Yhteys",
+    title: "Jutellaan!",
+    text: "Etsin töitä help deskin, testauksen tai web-kehityksen parista. Jos tiimissäsi on paikka *uteliaalle* tekijälle — tai haluat vain vaihtaa ajatuksia shakista ja akvarelleista — laita viestiä.",
+    emailButton: "Sähköposti",
+    location: "Joensuu",
+    footer: "© 2026 Maarit Hurskainen · Tehty käsin, teen ja kärsivällisyyden voimalla",
+  },
+  nav: { cta: "Ota yhteyttä", menuLabel: "Päävalikko" },
+} as const;
 
 export const navLinks = [
   { href: "#minusta", label: "Minusta" },
@@ -32,28 +88,24 @@ export const skillGroups = [
   {
     title: "Luova puoli",
     tone: "sage",
-    skills: ["Valokuvaus", "Akvarellimaalaus", "Pelisuunnittelu", "Kuvitus", "Shakki"],
+    skills: ["Valokuvaus", "Akvarellimaalaus", "Pelisuunnittelu", "Shakki"],
   },
 ] as const;
 
 export const aiPoints = [
   {
-    icon: "chat",
     title: "Kehotteet arjen työkaluna",
     text: "Käytän tekoälyä ideointiin, koodin selittämiseen ja tekstien hiomiseen — ja tarkistan aina lopputuloksen itse.",
   },
   {
-    icon: "code",
     title: "Koodaus tekoälyn kanssa",
     text: "Rakennan ja testaan nopeammin tekoälyavustajien kanssa, mutta ymmärrän mitä koodi tekee.",
   },
   {
-    icon: "bot",
     title: "Omat chatbotit",
     text: "Olen rakentanut chatbotin, joka vastaa kysymyksiin annetun aineiston pohjalta.",
   },
   {
-    icon: "shield",
     title: "Vastuullinen käyttö",
     text: "Tietosuoja, lähteiden tarkistus ja ihmisen harkinta kulkevat aina mukana.",
   },
@@ -63,24 +115,28 @@ export const timeline = [
   {
     period: "2026 –",
     title: "OAMK",
+    kind: "education",
     subtitle: "Oulun ammattikorkeakoulu",
     text: "Jatkan opintoja tieto- ja viestintätekniikan parissa ja syvennän osaamistani ohjelmistokehityksessä.",
   },
   {
     period: "2024 – 2026",
     title: "Riveria ICT",
+    kind: "education",
     subtitle: "Tieto- ja viestintätekniikan perustutkinto",
     text: "Ohjelmointia, testausta, IT-tukea ja verkkoja — sekä paljon omia projekteja oppituntien ulkopuolella.",
   },
   {
     period: "2025",
     title: "Työharjoittelu",
+    kind: "work",
     subtitle: "IT-tuki ja testaus",
     text: "Käyttäjien auttamista, laitteiden asennusta ja testitapausten kirjoittamista oikeassa työympäristössä.",
   },
   {
     period: "Ennen 2024",
     title: "Aiempi työkokemus",
+    kind: "work",
     subtitle: "Asiakaspalvelu",
     text: "Vuosien kokemus ihmisten kanssa työskentelystä: kuuntelemista, ongelmanratkaisua ja rauhallisuutta kiireessä.",
   },
@@ -120,13 +176,12 @@ export const projects = [
     kind: "Yrityksen verkkosivut",
     text: "Selkeät ja raikkaat verkkosivut siivousyritykselle — helppo löytää palvelut ja ottaa yhteyttä.",
     tags: ["Web-suunnittelu", "HTML & CSS"],
-    href: null,
+    href: "https://wowsiivous.fi",
   },
 ] as const;
 
-// LinkedIn and GitHub are placeholders until Maarit provides her real links.
 export const contact = {
   email: "maarit.hurskainen@icloud.com",
-  linkedin: "https://www.linkedin.com/",
-  github: "https://github.com/",
+  linkedin: "https://www.linkedin.com/in/maarit-hurskainen-8a227b335/",
+  github: "https://github.com/MaaritHurska/maarithurska.github.io",
 } as const;
