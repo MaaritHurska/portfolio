@@ -1,8 +1,8 @@
 export const jobTitles = [
-  "testiautomaatio",
+  "AI-automaatio",
+  "mobiilikehitys",
+  "testausautomaatio",
   "web-kehitys",
-  "AI-työkalut",
-  "pelisuunnittelu",
 ] as const;
 
 // Words wrapped in *asterisks* are rendered as italic serif emphasis.
@@ -10,7 +10,7 @@ export const hero = {
   label: "Hei, olen",
   firstName: "Maarit",
   lastName: "Hurskainen",
-  tagline: "Koodaan, testaan ja rakennan — ja välillä teen *muutakin*.",
+  tagline: "Rakennan ratkaisuja, joissa tekoäly tekee *oikeaa työtä*.",
   primaryCta: "Katso projektit",
   secondaryCta: "Tutustu minuun",
 } as const;
@@ -19,11 +19,12 @@ export const about = {
   label: "Minusta",
   heading: "Luova ihminen,\njoka sattuu\n*koodaamaan*",
   paragraphs: [
-    "Olen vastavalmistunut ICT-alan osaaja Suomesta. Pidän siitä, kun asiat toimivat — ja siitä, kun saan selvittää, *miksi* ne eivät toimi. Teen IT-tukea, testiautomaatiota ja web-kehitystä, ja rakennan omia pelejä.",
-    "Koodin ulkopuolella valokuvaan, maalaan akvarelleilla ja pelaan shakkia. Uskon, että sama *uteliaisuus* ja kärsivällisyys näkyy kaikessa mitä teen.",
+    "Olen ICT-osaaja, jota kiinnostaa erityisesti yksi kysymys: miten tekoäly voi muuttaa tapaa, jolla organisaatiot toimivat — ei vain nopeuttaa vanhoja prosesseja, vaan tehdä asioita *uudella tavalla*. Jatkan opintoja OAMKissa AI liike-elämässä -opinnoilla tammikuusta alkaen.",
+    "Olen rakentanut Flutter-sovelluksen tuotantoon asti, opiskellut RAG-hakua ja OpenAI API:a käytännössä ja tehnyt automaatiotestausta oikeassa kehitystiimissä. Pidän siitä, että *ymmärrän* mitä teen — en vain käytä työkaluja.",
+    "Koodin ulkopuolella valokuvaan, maalaan akvarelleilla ja pelaan shakkia.",
   ],
   english:
-    "In English: I'm a Finnish ICT graduate who codes, tests and builds — and paints, photographs and plays chess in between.",
+    "I'm a Finnish ICT graduate focused on AI automation and mobile development. I build things that work in production, not just in demos.",
   badge: "Valmistunut 2026",
   photoAlt: "Maarit Hurskainen",
 } as const;
@@ -37,7 +38,7 @@ export const sectionCopy = {
   ai: {
     label: "Tekoälyosaaminen",
     title: "Tekoäly on työkalu — ei *taikatemppu*",
-    intro: "Käytän tekoälyä käytännön työssä joka päivä. Tässä mitä se tarkoittaa minulle.",
+    intro: "Käytän tekoälyä käytännön työssä. Tässä mitä se tarkoittaa minulle.",
   },
   timeline: {
     label: "Polku",
@@ -54,7 +55,7 @@ export const sectionCopy = {
   contact: {
     label: "Yhteys",
     title: "Jutellaan!",
-    text: "Etsin töitä help deskin, testauksen tai web-kehityksen parista. Jos tiimissäsi on paikka *uteliaalle* tekijälle — tai haluat vain vaihtaa ajatuksia shakista ja akvarelleista — laita viestiä.",
+    text: "Haen töitä AI-automaation, mobiilikehityksen tai testauksen parista — Joensuusta tai etänä.",
     emailButton: "Sähköposti",
     location: "Joensuu",
     footer: "© 2026 Maarit Hurskainen · Tehty käsin, teen ja kärsivällisyyden voimalla",
@@ -71,24 +72,24 @@ export const navLinks = [
 
 export const skillGroups = [
   {
-    title: "Web-kehitys",
+    title: "AI & automaatio",
     tone: "peach",
-    skills: ["HTML & CSS", "JavaScript", "TypeScript", "React", "Flutter", "Git"],
+    skills: ["OpenAI API", "Python", "RAG-haku", "LangChain", "Prompt-suunnittelu"],
   },
   {
-    title: "Testaus",
+    title: "Mobiilikehitys & web",
     tone: "sage",
+    skills: ["Flutter", "React", "JavaScript", "TypeScript", "HTML & CSS", "Git"],
+  },
+  {
+    title: "Testausautomaatio",
+    tone: "peach",
     skills: ["Robot Framework", "Playwright", "Manuaalinen testaus", "Testitapaukset", "Bugiraportointi"],
   },
   {
     title: "IT-tuki",
-    tone: "peach",
-    skills: ["Windows", "Microsoft 365", "Verkot", "Laiteasennukset", "Käyttäjätuki"],
-  },
-  {
-    title: "Luova puoli",
     tone: "sage",
-    skills: ["Valokuvaus", "Akvarellimaalaus", "Pelisuunnittelu", "Shakki"],
+    skills: ["Windows", "Microsoft 365", "Verkot", "Laiteasennukset", "Käyttäjätuki"],
   },
 ] as const;
 
@@ -103,7 +104,7 @@ export const aiPoints = [
   },
   {
     title: "Omat chatbotit",
-    text: "Olen rakentanut chatbotin, joka vastaa kysymyksiin annetun aineiston pohjalta.",
+    text: "Harjoittelussa rakensin RAG-pohjaisen botin OpenAI API:lla. Opin, miten aineiston rakenne vaikuttaa vastausten tarkkuuteen.",
   },
   {
     title: "Vastuullinen käyttö",
@@ -114,31 +115,31 @@ export const aiPoints = [
 export const timeline = [
   {
     period: "2026 –",
-    title: "OAMK",
+    title: "OAMK — AI liike-elämässä",
     kind: "education",
-    subtitle: "Oulun ammattikorkeakoulu",
-    text: "Jatkan opintoja tieto- ja viestintätekniikan parissa ja syvennän osaamistani ohjelmistokehityksessä.",
+    subtitle: "Oulun ammattikorkeakoulu, tradenomi",
+    text: "Tekoäly ja automaatio liiketoiminnan kehittämisessä. Alkaa tammikuussa 2026.",
   },
   {
     period: "2024 – 2026",
     title: "Riveria ICT",
     kind: "education",
     subtitle: "Tieto- ja viestintätekniikan perustutkinto",
-    text: "Ohjelmointia, testausta, IT-tukea ja verkkoja — sekä paljon omia projekteja oppituntien ulkopuolella.",
+    text: "Ohjelmointia, testausta ja IT-tukea — sekä yli 1 000 tuntia harjoittelua oikeassa kehitystiimissä.",
   },
   {
     period: "2025",
     title: "Työharjoittelu",
     kind: "work",
     subtitle: "IT-tuki ja testaus",
-    text: "Käyttäjien auttamista, laitteiden asennusta ja testitapausten kirjoittamista oikeassa työympäristössä.",
+    text: "Automaatiotestaus Robot Frameworkilla. AI-pohjaisia botteja OpenAI API:lla.",
   },
   {
     period: "Ennen 2024",
     title: "Aiempi työkokemus",
     kind: "work",
     subtitle: "Asiakaspalvelu",
-    text: "Vuosien kokemus ihmisten kanssa työskentelystä: kuuntelemista, ongelmanratkaisua ja rauhallisuutta kiireessä.",
+    text: "Yli 10 vuotta asiakaspalvelussa. Jäi käteen: ongelmanratkaisu, selkeä viestintä, rauhallisuus paineen alla.",
   },
 ] as const;
 
@@ -152,22 +153,22 @@ export const projects = [
   },
   {
     title: "Revansklubben",
-    kind: "Flutter-sovellus",
-    text: "Mobiilisovellus, jossa pelikaverit pitävät kirjaa otteluista ja reilusta revanssista.",
+    kind: "Flutter-sovellus · Firebase",
+    text: "Mobiilisovellus tietovisaklubille. iOS, Android ja selain. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Viety App Store -reviewiin asti.",
     tags: ["Flutter", "Dart"],
     href: null,
   },
   {
     title: "Kindgarden World",
-    kind: "Selainpeli",
-    text: "Ystävällisyyden joulukalenteripeli: jokainen luukku kasvattaa puutarhaa pienellä hyvällä teolla.",
+    kind: "Selainpeli · React · Vite",
+    text: "Joulukalenteripeli, jossa jokainen luukku kasvattaa talvipuutarhaa hyvällä teolla. Kaksikielinen, selainpohjainen, ei palvelinriippuvuuksia.",
     tags: ["JavaScript", "Pelisuunnittelu", "Kuvitus"],
     href: "https://kindgardenworld.com",
   },
   {
     title: "AI-chatbot",
-    kind: "Tekoälyprojekti",
-    text: "Chatbot, joka vastaa kysymyksiin annetun aineiston perusteella selkeästi ja ystävällisesti.",
+    kind: "Tekoälyprojekti · Python · OpenAI",
+    text: "RAG-pohjainen botti, joka hakee vastauksia dokumenteista. Projekti opetti, miten aineiston rakenne vaikuttaa vastausten tarkkuuteen — ja miksi pelkkä API-kutsu ei riitä.",
     tags: ["Tekoäly", "Kehotteet"],
     href: null,
   },

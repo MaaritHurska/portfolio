@@ -13,7 +13,7 @@ import {
 
 const title = "Maarit Hurskainen — kehittäjä ja luova tekijä";
 const description =
-  "Koodaan, testaan ja rakennan — ja välillä teen muutakin. IT-tuki, testiautomaatio, web-kehitys, tekoälytyökalut ja pelit.";
+  "Rakennan ratkaisuja, joissa tekoäly tekee oikeaa työtä. AI-automaatio, mobiilikehitys, testausautomaatio ja web-kehitys.";
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
