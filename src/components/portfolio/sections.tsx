@@ -316,7 +316,7 @@ export function Timeline() {
                   <p className="label-caps">{item.period}</p>
                   <h3 className="mt-2 text-2xl font-semibold">{item.title}</h3>
                   <p className="font-medium text-muted-foreground">{item.subtitle}</p>
-                  <p className="mt-3 leading-relaxed">{item.text}</p>
+                  {item.text ? <p className="mt-3 leading-relaxed">{item.text}</p> : null}
                 </div>
               </li>
             ))}

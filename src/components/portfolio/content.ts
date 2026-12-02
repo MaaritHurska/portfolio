@@ -125,7 +125,7 @@ export const timeline = [
     title: "Riveria ICT",
     kind: "education",
     subtitle: "Tieto- ja viestintätekniikan perustutkinto",
-    text: "Ohjelmointia, testausta ja IT-tukea — sekä yli 1 000 tuntia harjoittelua oikeassa kehitystiimissä.",
+    text: "",
   },
   {
     period: "2025",
