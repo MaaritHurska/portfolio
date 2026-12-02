@@ -74,7 +74,7 @@ export const skillGroups = [
   {
     title: "AI & automaatio",
     tone: "peach",
-    skills: ["OpenAI API", "Python", "RAG-haku", "LangChain", "Prompt-suunnittelu"],
+    skills: ["OpenAI API", "Claude", "Python", "RAG-haku", "LangChain", "Prompt-suunnittelu"],
   },
   {
     title: "Mobiilikehitys & web",
