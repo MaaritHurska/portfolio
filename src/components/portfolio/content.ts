@@ -39,9 +39,9 @@ export const sectionCopy = {
     intro: "",
   },
   ai: {
-    label: "Tekoälyosaaminen",
-    title: "Tekoäly on työkalu — ei *taikatemppu*",
-    intro: "Käytän tekoälyä käytännön työssä. Tässä mitä se tarkoittaa minulle.",
+    label: "TEKOÄLY & TULEVAISUUS",
+    title: "Vähemmän rutiinia. Enemmän mahdollisuuksia.",
+    intro: "Tekoäly kiinnostaa minua, koska se voi muuttaa paitsi työn tekemistä myös sitä, mihin ihmiset pystyvät.",
   },
   timeline: {
     label: "Polku",
@@ -98,20 +98,20 @@ export const skillGroups = [
 
 export const aiPoints = [
   {
-    title: "Kehotteet arjen työkaluna",
-    text: "Käytän tekoälyä ideointiin, koodin selittämiseen ja tekstien hiomiseen — ja tarkistan aina lopputuloksen itse.",
+    title: "Oppiminen ilman vanhoja rajoja",
+    text: "Uusien taitojen opettelu ja omien ideoiden toteuttaminen tulee mahdolliseksi yhä useammalle.",
   },
   {
-    title: "Koodaus tekoälyn kanssa",
-    text: "Rakennan ja testaan nopeammin tekoälyavustajien kanssa, mutta ymmärrän mitä koodi tekee.",
+    title: "Ihmisille aikaa tärkeämpään",
+    text: "Automaatio voi vapauttaa meidät toistuvista tehtävistä ja antaa tilaa työlle, jossa ihmisen osaaminen todella näkyy.",
   },
   {
-    title: "Omat chatbotit",
-    text: "Harjoittelussa rakensin RAG-pohjaisen botin OpenAI API:lla. Opin, miten aineiston rakenne vaikuttaa vastausten tarkkuuteen.",
+    title: "Kokeilemalla ymmärrykseen",
+    text: "Tutkin tekoälyn mahdollisuuksia käytännössä, esimerkiksi RAG-ratkaisuilla ja OpenAI API:lla.",
   },
   {
-    title: "Vastuullinen käyttö",
-    text: "Tietosuoja, lähteiden tarkistus ja ihmisen harkinta kulkevat aina mukana.",
+    title: "Teknologia ihmisen puolella",
+    text: "Tekoälyn pitää auttaa ihmisiä. Vastuu, harkinta ja kriittinen ajattelu kuuluvat edelleen ihmiselle.",
   },
 ] as const;
 
