@@ -36,7 +36,7 @@ export const sectionCopy = {
   skills: {
     label: "Taidot",
     title: "Mitä *osaan*",
-    intro: "Ei prosenttipalkkeja — vain asioita, joita oikeasti käytän.",
+    intro: "",
   },
   ai: {
     label: "Tekoälyosaaminen",
@@ -92,7 +92,7 @@ export const skillGroups = [
   {
     title: "IT-tuki",
     tone: "sage",
-    skills: ["Windows", "Microsoft 365", "Verkot", "Laiteasennukset", "Käyttäjätuki"],
+    skills: ["Windows", "Microsoft 365", "Verkot", "Käyttäjätuki"],
   },
 ] as const;
 
