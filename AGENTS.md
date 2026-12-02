@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Site copy lives in `src/components/portfolio/content.ts`; sections only render it. Why: text changes stay out of layout code.
+- Colors, fonts and shadows are tokens in `src/styles.css` (light theme only, no dark mode). Why: the warm palette is intentional and must stay consistent.
+- UI text is Finnish. Why: the owner's audience is Finnish.
