@@ -1,7 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import type { ReactNode } from "react";
 
-import portrait from "@/assets/maarit.jpg.asset.json";
 import { cn } from "@/lib/utils";
 
 import {
@@ -19,6 +18,9 @@ import {
 import { Blob, GithubIcon, LinkedinIcon, Sprout, Wave } from "./decor";
 import { Reveal } from "./motion";
 import { RotatingTitles } from "./rotating-titles";
+
+// Served from public/ so the photo loads on any static host (GitHub Pages), not only on Lovable.
+const portraitSrc = "/kuvat/profiilikuva_maarit_hurskainen.jpg";
 
 const container = "mx-auto w-full max-w-6xl px-5 sm:px-8";
 
@@ -202,7 +204,7 @@ export function About() {
           <Blob className="absolute -right-10 -top-12 w-[85%] text-peach/45" />
           <Blob className="absolute -bottom-12 -left-12 w-[70%] rotate-90 text-sage/30" />
           <img
-            src={portrait.url}
+            src={portraitSrc}
             alt={about.photoAlt}
             loading="lazy"
             width={800}

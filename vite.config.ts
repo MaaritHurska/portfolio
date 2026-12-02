@@ -9,10 +9,17 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// GitHub Pages serves static files only. With GITHUB_PAGES=true the build skips the
+// Cloudflare server (nitro) and prerenders every page to plain HTML in dist/client.
+// Lovable builds don't set this variable, so they are unchanged.
+const isGithubPages = process.env["GITHUB_PAGES"] === "true";
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
+    ...(isGithubPages ? { prerender: { enabled: true, crawlLinks: true } } : {}),
   },
+  ...(isGithubPages ? { nitro: false as const } : {}),
 });
