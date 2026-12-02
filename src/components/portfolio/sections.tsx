@@ -224,7 +224,7 @@ export function Skills() {
     <div>
       <Wave className="-mb-px text-card" />
       <section id="taidot" className="relative scroll-mt-16 overflow-hidden bg-card">
-        <SectionNumber n="02" className="-left-3 top-0 sm:left-4" />
+        <SectionNumber n="03" className="-left-3 top-0 sm:left-4" />
         <div className={cn(container, "relative py-16 sm:py-24")}>
           <SectionHeading label={copy.label} title={copy.title} intro={copy.intro} />
           <div className="mt-14 grid gap-6 sm:grid-cols-2">
@@ -263,7 +263,7 @@ export function AiHighlight() {
   return (
     <section aria-labelledby="ai-otsikko" className={cn(container, "py-16 sm:py-24")}>
       <Reveal className="relative overflow-hidden rounded-[2rem] bg-sage p-8 text-secondary-foreground sm:p-14">
-        <SectionNumber n="03" className="-right-2 -top-2 text-background/20 sm:right-6" />
+        <SectionNumber n="04" className="-right-2 -top-2 text-background/20 sm:right-6" />
         <div className="relative">
           <p className="label-caps text-foreground">{copy.label}</p>
           <h2
@@ -299,7 +299,7 @@ export function Timeline() {
     <div>
       <Wave className="-mb-px text-card" />
       <section id="polku" className="relative scroll-mt-16 overflow-hidden bg-card">
-        <SectionNumber n="04" className="-right-4 top-0 sm:right-6" />
+        <SectionNumber n="05" className="-right-4 top-0 sm:right-6" />
         <div
           className={cn(
             container,
@@ -352,7 +352,7 @@ export function Projects() {
   const copy = sectionCopy.projects;
   return (
     <section id="projektit" className="relative scroll-mt-16 overflow-hidden">
-      <SectionNumber n="05" className="-left-3 top-4 sm:left-4" />
+      <SectionNumber n="02" className="-left-3 top-4 sm:left-4" />
       <div className={cn(container, "relative py-16 sm:py-24")}>
         <SectionHeading label={copy.label} title={copy.title} intro={copy.intro} />
         <ul className="mt-14 grid gap-6 sm:grid-cols-2">

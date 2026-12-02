@@ -68,9 +68,9 @@ export const sectionCopy = {
 
 export const navLinks = [
   { href: "#minusta", label: "Minusta" },
+  { href: "#projektit", label: "Projektit" },
   { href: "#taidot", label: "Taidot" },
   { href: "#polku", label: "Polku" },
-  { href: "#projektit", label: "Projektit" },
 ] as const;
 
 export const skillGroups = [

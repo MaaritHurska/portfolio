@@ -47,10 +47,10 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <Projects />
         <Skills />
         <AiHighlight />
         <Timeline />
-        <Projects />
         <Contact />
       </main>
     </div>
