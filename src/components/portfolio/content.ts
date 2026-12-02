@@ -17,7 +17,7 @@ export const hero = {
 
 export const about = {
   label: "Minusta",
-  heading: "Luova ihminen,\njoka sattuu\n*koodaamaan*",
+  heading: "Uusi suunta.\nIntohimona *koodaaminen.*",
   paragraphs: [
     "Tein kymmenen vuotta töitä asiakaspalvelussa ja taloushallinnossa. Olin hyvä siinä, mutta jokin puuttui.",
     "Sitten kiinnostuin koodaamisesta ja löysin jotain, mitä en ollut aiemmin kokenut. Halun ymmärtää, miten jokin toimii. Ei vain käyttää sitä.",
