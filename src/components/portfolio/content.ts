@@ -19,12 +19,15 @@ export const about = {
   label: "Minusta",
   heading: "Luova ihminen,\njoka sattuu\n*koodaamaan*",
   paragraphs: [
-    "Olen ICT-osaaja, jota kiinnostaa erityisesti yksi kysymys: miten tekoäly voi muuttaa tapaa, jolla organisaatiot toimivat — ei vain nopeuttaa vanhoja prosesseja, vaan tehdä asioita *uudella tavalla*. Jatkan opintoja OAMKissa AI liike-elämässä -opinnoilla tammikuusta alkaen.",
-    "Olen rakentanut Flutter-sovelluksen tuotantoon asti, opiskellut RAG-hakua ja OpenAI API:a käytännössä ja tehnyt automaatiotestausta oikeassa kehitystiimissä. Pidän siitä, että *ymmärrän* mitä teen — en vain käytä työkaluja.",
-    "Koodin ulkopuolella valokuvaan, maalaan akvarelleilla ja pelaan shakkia.",
+    "Tein kymmenen vuotta töitä asiakaspalvelussa ja taloushallinnossa. Olin hyvä siinä, mutta jokin puuttui.",
+    "Sitten kiinnostuin koodaamisesta ja löysin jotain, mitä en ollut aiemmin kokenut. Halun ymmärtää, miten jokin toimii. Ei vain käyttää sitä.",
+    "Ohjelmoinnissa minua kiehtoo se, ettei koskaan tule valmiiksi. Aina on jotain uutta opittavaa, kokeiltavaa ja rakennettavaa. Uppoudun helposti kiinnostavaan projektiin tuntikausiksi ja huomaan illalla olevani edelleen täynnä energiaa. Rakastan sitä hetkeä, kun pitkään mietityttänyt asia vihdoin loksahtaa paikalleen.",
+    "Tekoälyssä minua kiehtoo ennen kaikkea se, mitä se mahdollistaa. Ideoita, jotka aiemmin tuntuivat saavuttamattomilta, ja enemmän aikaa sille mikä oikeasti merkitsee. Haluan nähdä maailman, jossa ihmisten aika ei kulu toistuviin rutiineihin vaan jää tilaa luovuudelle ja merkitykselliselle työlle. Siksi jatkan opintojani OAMKissa AI liike-elämässä -ohjelmassa tammikuussa 2027.",
+    "En esitä olevani valmis. Olen utelias tekijä, jolla on kymmenen vuotta kokemusta ihmisten kanssa työskentelystä ja halu rakentaa uusia ratkaisuja teknologian avulla.",
+    "Koodin ulkopuolella valokuvaan, maalaan akvarelleilla ja pelaan shakkia. Luovuus ja uteliaisuus kulkevat mukanani kaikessa.",
   ],
   english:
-    "I'm a Finnish ICT graduate focused on AI automation and mobile development. I build things that work in production, not just in demos.",
+    "I'm a career changer with ten years in customer service and finance. I found a genuine passion for programming and I'm fascinated by AI's potential, not as a buzzword, but as a tool that gives people more time for meaningful work.",
   badge: "Valmistunut 2026",
   photoAlt: "Maarit Hurskainen",
 } as const;
