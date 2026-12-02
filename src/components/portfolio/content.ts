@@ -114,11 +114,11 @@ export const aiPoints = [
 
 export const timeline = [
   {
-    period: "2026 –",
+    period: "2027 –",
     title: "OAMK — AI liike-elämässä",
     kind: "education",
     subtitle: "Oulun ammattikorkeakoulu, tradenomi",
-    text: "Tekoäly ja automaatio liiketoiminnan kehittämisessä. Alkaa tammikuussa 2026.",
+    text: "Tekoäly ja automaatio liiketoiminnan kehittämisessä. Alkaa tammikuussa 2027.",
   },
   {
     period: "2024 – 2026",
