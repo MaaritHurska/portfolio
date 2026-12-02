@@ -139,7 +139,7 @@ export const timeline = [
     title: "Aiempi työkokemus",
     kind: "work",
     subtitle: "Asiakaspalvelu",
-    text: "Yli 10 vuotta asiakaspalvelussa. Jäi käteen: ongelmanratkaisu, selkeä viestintä, rauhallisuus paineen alla.",
+    text: "Yli 10 vuotta asiakaspalvelussa. Ongelmanratkaisu, selkeä viestintä, rauhallisuus paineen alla.",
   },
 ] as const;
 
