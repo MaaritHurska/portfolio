@@ -58,7 +58,7 @@ export const sectionCopy = {
   contact: {
     label: "Yhteys",
     title: "Jutellaan!",
-    text: "Haen töitä AI-automaation, mobiilikehityksen tai testauksen parista — Joensuusta tai etänä.",
+    text: "Haluan olla mukana kehittämässä uusia tapoja hyödyntää teknologiaa. Etsin mahdollisuuksia AI-automaation, ohjelmistokehityksen tai testauksen parista – Joensuusta tai etänä.",
     emailButton: "Sähköposti",
     location: "Joensuu",
     footer: "© 2026 Maarit Hurskainen · Tehty käsin, teen ja kärsivällisyyden voimalla",
