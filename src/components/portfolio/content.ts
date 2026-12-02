@@ -24,7 +24,7 @@ export const about = {
     "Ohjelmoinnissa minua kiehtoo se, ettei koskaan tule valmiiksi. Aina on jotain uutta opittavaa, kokeiltavaa ja rakennettavaa. Uppoudun helposti kiinnostavaan projektiin tuntikausiksi ja huomaan illalla olevani edelleen täynnä energiaa. Rakastan sitä hetkeä, kun pitkään mietityttänyt asia vihdoin loksahtaa paikalleen.",
     "Tekoälyssä minua kiehtoo ennen kaikkea se, mitä se mahdollistaa. Ideoita, jotka aiemmin tuntuivat saavuttamattomilta, ja enemmän aikaa sille mikä oikeasti merkitsee. Haluan nähdä maailman, jossa ihmisten aika ei kulu toistuviin rutiineihin vaan jää tilaa luovuudelle ja merkitykselliselle työlle. Siksi jatkan opintojani OAMKissa AI liike-elämässä -ohjelmassa tammikuussa 2027.",
     "En esitä olevani valmis. Olen utelias tekijä, jolla on kymmenen vuotta kokemusta ihmisten kanssa työskentelystä ja halu rakentaa uusia ratkaisuja teknologian avulla.",
-    "Koodin ulkopuolella valokuvaan, maalaan akvarelleilla ja pelaan shakkia. Luovuus ja uteliaisuus kulkevat mukanani kaikessa.",
+    "Koodin ulkopuolella valokuvaan, maalaan ja pelaan shakkia. Luovuus ja uteliaisuus kulkevat mukanani kaikessa.",
   ],
   english:
     "I'm a career changer with ten years in customer service and finance. I found a genuine passion for programming and I'm fascinated by AI's potential, not as a buzzword, but as a tool that gives people more time for meaningful work.",
