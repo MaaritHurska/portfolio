@@ -173,14 +173,18 @@
   border-radius: 1rem;
   box-shadow: var(--shadow-soft);
   transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 @utility card-lift {
   &:hover {
-    transform: translateY(-6px);
     box-shadow: var(--shadow-lift);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    &:hover {
+      transform: translateY(-6px);
+    }
   }
 }
 
@@ -240,5 +244,131 @@
 @utility caret-blink {
   @media (prefers-reduced-motion: no-preference) {
     animation: caret-blink 1s steps(1) infinite;
+  }
+}
+
+/* ---------- Motion: calm and organic, never bouncy ---------- */
+
+/* Scroll reveal; the Reveal component sets data-shown. */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition:
+    opacity 0.6s cubic-bezier(0.25, 0.1, 0.25, 1),
+    transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
+  &[data-shown] {
+    opacity: 1;
+    transform: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transform: none;
+  }
+}
+
+@keyframes float-up {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-18px) scale(1.03);
+  }
+}
+
+@keyframes float-down {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(18px) scale(1.03);
+  }
+}
+
+@utility float-up {
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: float-up 7s ease-in-out infinite;
+  }
+}
+
+@utility float-down {
+  will-change: transform;
+  @media (prefers-reduced-motion: no-preference) {
+    animation: float-down 9s ease-in-out infinite;
+  }
+}
+
+@keyframes enter-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes enter-left {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+}
+
+@keyframes nav-drop {
+  from {
+    transform: translateY(-100%);
+  }
+}
+
+/* Page-load entrances; set --enter-delay on the element. */
+@utility enter-fade {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: enter-fade 0.7s cubic-bezier(0.25, 0.1, 0.25, 1) var(--enter-delay, 0s) backwards;
+  }
+}
+
+@utility enter-left {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: enter-left 0.7s cubic-bezier(0.25, 0.1, 0.25, 1) var(--enter-delay, 0s) backwards;
+  }
+}
+
+@utility nav-drop {
+  @media (prefers-reduced-motion: no-preference) {
+    animation: nav-drop 0.5s cubic-bezier(0.25, 0.1, 0.25, 1) 0.1s backwards;
+  }
+}
+
+/* Menu links: peach underline growing from the left */
+@utility link-underline {
+  position: relative;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    height: 2px;
+    width: 100%;
+    background-color: var(--color-peach);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.2s ease;
+  }
+  &:hover::after,
+  &:focus-visible::after {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes dot-pulse {
+  50% {
+    transform: scale(1.4);
+  }
+}
+
+/* Timeline dot pulses once when its card is revealed */
+@utility dot-pulse {
+  @media (prefers-reduced-motion: no-preference) {
+    [data-shown] & {
+      animation: dot-pulse 0.4s ease-in-out 0.25s 1;
+    }
   }
 }

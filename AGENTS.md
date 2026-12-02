@@ -34,3 +34,4 @@ use the editor.
 - Site copy lives in `src/components/portfolio/content.ts`; sections only render it. Why: text changes stay out of layout code.
 - Colors, fonts and shadows are tokens in `src/styles.css` (light theme only, no dark mode). Why: the warm palette is intentional and must stay consistent.
 - UI text is Finnish. Why: the owner's audience is Finnish.
+- Motion: scroll reveals go through `Reveal` in `src/components/portfolio/motion.tsx` (wrap cards, never put `reveal` on an element with its own hover transform); keyframes and motion utilities live in `src/styles.css` and are gated on `prefers-reduced-motion`. Why: one place to tune motion, and reduced-motion visitors get fades only.

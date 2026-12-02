@@ -17,6 +17,7 @@ import {
   timeline,
 } from "./content";
 import { Blob, GithubIcon, LinkedinIcon, Sprout, Wave } from "./decor";
+import { Reveal } from "./motion";
 import { RotatingTitles } from "./rotating-titles";
 
 const container = "mx-auto w-full max-w-6xl px-5 sm:px-8";
@@ -40,7 +41,10 @@ function Em({ text }: { text: string }) {
 
 function SectionNumber({ n, className }: { n: string; className?: string }) {
   return (
-    <span aria-hidden="true" className={cn("section-number absolute text-forest/[0.07]", className)}>
+    <span
+      aria-hidden="true"
+      className={cn("section-number absolute text-forest/[0.07]", className)}
+    >
       {n}
     </span>
   );
@@ -48,7 +52,7 @@ function SectionNumber({ n, className }: { n: string; className?: string }) {
 
 function SectionHeading({ label, title, intro }: { label: string; title: string; intro?: string }) {
   return (
-    <div className="grid items-end gap-6 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
+    <Reveal className="grid items-end gap-6 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
       <div>
         <p className="label-caps">{label}</p>
         <h2 className="mt-4 text-4xl font-bold leading-[1.02] sm:text-5xl lg:text-6xl">
@@ -56,7 +60,7 @@ function SectionHeading({ label, title, intro }: { label: string; title: string;
         </h2>
       </div>
       {intro ? <p className="text-lg text-muted-foreground lg:pb-2">{intro}</p> : null}
-    </div>
+    </Reveal>
   );
 }
 
@@ -89,7 +93,7 @@ function PillLink({
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-40 bg-background/80 backdrop-blur-md">
+    <header className="nav-drop sticky top-0 z-40 bg-background/80 backdrop-blur-md">
       <div className={cn(container, "flex h-16 items-center justify-between gap-4")}>
         <a
           href="#alku"
@@ -106,7 +110,7 @@ export function SiteHeader() {
         </a>
         <nav aria-label={sectionCopy.nav.menuLabel} className="hidden items-center gap-8 md:flex">
           {navLinks.map((link) => (
-            <a key={link.href} href={link.href} className="link-peach text-sm font-medium">
+            <a key={link.href} href={link.href} className="link-underline text-sm font-medium">
               {link.label}
             </a>
           ))}
@@ -125,10 +129,10 @@ export function SiteHeader() {
 export function Hero() {
   return (
     <section id="alku" className="relative overflow-hidden">
-      <Blob className="pointer-events-none absolute left-[12%] top-[-6%] w-[min(54rem,120vw)] text-sage/15" />
+      <Blob className="pointer-events-none absolute left-[12%] top-[-6%] w-[min(54rem,120vw)] text-sage/15 float-up" />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-[8%] right-[6%] size-24 rounded-full bg-peach/35 sm:size-36"
+        className="float-down pointer-events-none absolute bottom-[8%] right-[6%] size-24 rounded-full bg-peach/35 sm:size-36"
       />
       <div
         className={cn(
@@ -136,17 +140,21 @@ export function Hero() {
           "relative flex min-h-[calc(100svh-4rem)] flex-col justify-center py-16",
         )}
       >
-        <p className="label-caps">{hero.label}</p>
+        <p className="label-caps enter-fade [--enter-delay:0.1s]">{hero.label}</p>
         <h1 className="display-name mt-5">
-          <span className="block">{hero.firstName}</span>
-          <span className="block md:pl-[0.6em]">{hero.lastName}</span>
+          <span className="enter-left block [--enter-delay:0.2s]">{hero.firstName}</span>
+          <span className="enter-left block [--enter-delay:0.35s] md:pl-[0.6em]">
+            {hero.lastName}
+          </span>
         </h1>
         <div className="mt-10 max-w-xl sm:mt-14 lg:ml-[42%]">
-          <RotatingTitles titles={jobTitles} />
-          <p className="mt-5 text-xl leading-relaxed text-foreground/85">
-            <Em text={hero.tagline} />
-          </p>
-          <div className="mt-9 flex flex-wrap gap-4">
+          <div className="enter-fade [--enter-delay:0.5s]">
+            <RotatingTitles titles={jobTitles} />
+            <p className="mt-5 text-xl leading-relaxed text-foreground/85">
+              <Em text={hero.tagline} />
+            </p>
+          </div>
+          <div className="enter-fade mt-9 flex flex-wrap gap-4 [--enter-delay:0.65s]">
             <PillLink href="#projektit" tone="peach">
               {hero.primaryCta}
             </PillLink>
@@ -170,7 +178,7 @@ export function About() {
           "relative grid items-center gap-16 py-20 sm:py-28 md:grid-cols-[1.15fr_0.85fr]",
         )}
       >
-        <div>
+        <Reveal>
           <p className="label-caps">{about.label}</p>
           <h2 className="mt-5 whitespace-pre-line text-[clamp(2.5rem,6.2vw,4.75rem)] font-bold leading-[1.02]">
             <Em text={about.heading} />
@@ -188,9 +196,9 @@ export function About() {
               {about.english}
             </p>
           </div>
-        </div>
+        </Reveal>
 
-        <div className="relative mx-auto w-full max-w-sm md:mt-24">
+        <Reveal delay={0.1} className="relative mx-auto w-full max-w-sm md:mt-24">
           <Blob className="absolute -right-10 -top-12 w-[85%] text-peach/45" />
           <Blob className="absolute -bottom-12 -left-12 w-[70%] rotate-90 text-sage/30" />
           <img
@@ -204,7 +212,7 @@ export function About() {
           <div className="absolute -bottom-4 right-0 rotate-[-6deg] rounded-full bg-peach px-5 py-3 font-serif text-lg font-semibold text-accent-foreground shadow-soft sm:-right-5">
             {about.badge}
           </div>
-        </div>
+        </Reveal>
       </div>
     </section>
   );
@@ -220,23 +228,27 @@ export function Skills() {
         <div className={cn(container, "relative py-16 sm:py-24")}>
           <SectionHeading label={copy.label} title={copy.title} intro={copy.intro} />
           <div className="mt-14 grid gap-6 sm:grid-cols-2">
-            {skillGroups.map((group) => (
-              <div key={group.title} className="card-soft bg-background p-8">
-                <h3 className="text-2xl font-semibold">{group.title}</h3>
-                <ul className="mt-5 flex flex-wrap gap-2">
-                  {group.skills.map((skill) => (
-                    <li
-                      key={skill}
-                      className={cn(
-                        "rounded-full px-4 py-1.5 text-sm font-medium",
-                        group.tone === "peach" ? "bg-peach/50" : "bg-sage/40",
-                      )}
-                    >
-                      {skill}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+            {skillGroups.map((group, i) => (
+              <Reveal key={group.title} delay={i * 0.1} className="flex">
+                <div className="card-soft w-full bg-background p-8">
+                  <h3 className="text-2xl font-semibold">{group.title}</h3>
+                  <ul className="mt-5 flex flex-wrap gap-2">
+                    {group.skills.map((skill) => (
+                      <li
+                        key={skill}
+                        className={cn(
+                          "rounded-full px-4 py-1.5 text-sm font-medium transition-[scale,background-color] duration-150 ease-in-out motion-safe:hover:scale-105",
+                          group.tone === "peach"
+                            ? "bg-peach/50 hover:bg-peach/65"
+                            : "bg-sage/40 hover:bg-sage/55",
+                        )}
+                      >
+                        {skill}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </Reveal>
             ))}
           </div>
         </div>
@@ -250,7 +262,7 @@ export function AiHighlight() {
   const copy = sectionCopy.ai;
   return (
     <section aria-labelledby="ai-otsikko" className={cn(container, "py-16 sm:py-24")}>
-      <div className="relative overflow-hidden rounded-[2rem] bg-sage p-8 text-secondary-foreground sm:p-14">
+      <Reveal className="relative overflow-hidden rounded-[2rem] bg-sage p-8 text-secondary-foreground sm:p-14">
         <SectionNumber n="03" className="-right-2 -top-2 text-background/20 sm:right-6" />
         <div className="relative">
           <p className="label-caps text-foreground">{copy.label}</p>
@@ -262,16 +274,21 @@ export function AiHighlight() {
           </h2>
           <p className="mt-6 max-w-xl text-lg">{copy.intro}</p>
           <ul className="mt-12 grid gap-5 sm:grid-cols-2">
-            {aiPoints.map((point) => (
-              <li key={point.title} className="rounded-2xl bg-background/85 p-7">
+            {aiPoints.map((point, i) => (
+              <Reveal
+                as="li"
+                key={point.title}
+                delay={i * 0.1}
+                className="rounded-2xl bg-background/85 p-7"
+              >
                 <span aria-hidden="true" className="block h-1 w-10 rounded-full bg-peach" />
                 <h3 className="mt-4 text-xl font-semibold">{point.title}</h3>
                 <p className="mt-2 leading-relaxed text-foreground/85">{point.text}</p>
-              </li>
+              </Reveal>
             ))}
           </ul>
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }
@@ -284,9 +301,12 @@ export function Timeline() {
       <section id="polku" className="relative scroll-mt-16 overflow-hidden bg-card">
         <SectionNumber n="04" className="-right-4 top-0 sm:right-6" />
         <div
-          className={cn(container, "relative grid gap-12 py-16 sm:py-24 lg:grid-cols-[0.8fr_1.2fr]")}
+          className={cn(
+            container,
+            "relative grid gap-12 py-16 sm:py-24 lg:grid-cols-[0.8fr_1.2fr]",
+          )}
         >
-          <div className="lg:sticky lg:top-28 lg:self-start">
+          <Reveal className="lg:sticky lg:top-28 lg:self-start">
             <p className="label-caps">{copy.label}</p>
             <h2 className="mt-4 text-4xl font-bold leading-[1.02] sm:text-5xl lg:text-6xl">
               <Em text={copy.title} />
@@ -301,14 +321,14 @@ export function Timeline() {
                 {copy.work}
               </li>
             </ul>
-          </div>
+          </Reveal>
           <ol className="relative border-l-2 border-sage/50 pl-8">
             {timeline.map((item) => (
-              <li key={item.title} className="relative pb-7 last:pb-0">
+              <Reveal as="li" key={item.title} className="relative pb-7 last:pb-0">
                 <span
                   aria-hidden="true"
                   className={cn(
-                    "absolute -left-[2.6rem] top-7 size-5 rounded-full ring-4 ring-card",
+                    "dot-pulse absolute -left-[2.6rem] top-7 size-5 rounded-full ring-4 ring-card",
                     item.kind === "education" ? "bg-peach" : "bg-sage",
                   )}
                 />
@@ -318,7 +338,7 @@ export function Timeline() {
                   <p className="font-medium text-muted-foreground">{item.subtitle}</p>
                   {item.text ? <p className="mt-3 leading-relaxed">{item.text}</p> : null}
                 </div>
-              </li>
+              </Reveal>
             ))}
           </ol>
         </div>
@@ -337,37 +357,44 @@ export function Projects() {
         <SectionHeading label={copy.label} title={copy.title} intro={copy.intro} />
         <ul className="mt-14 grid gap-6 sm:grid-cols-2">
           {projects.map((project, i) => (
-            <li
+            <Reveal
+              as="li"
               key={project.title}
-              className={cn(
-                "card-soft card-lift flex flex-col overflow-hidden bg-card",
-                projects.length % 2 === 1 && "sm:last:col-span-2",
-              )}
+              delay={i * 0.1}
+              className={cn("flex", projects.length % 2 === 1 && "sm:last:col-span-2")}
             >
-              <div className={cn("h-2.5", i % 2 === 0 ? "bg-peach" : "bg-sage")} />
-              <div className="flex flex-1 flex-col p-8">
-                <p className="label-caps">{project.kind}</p>
-                <h3 className="mt-2 text-3xl font-semibold">{project.title}</h3>
-                <p className="mt-3 max-w-2xl flex-1 leading-relaxed">{project.text}</p>
-                <ul className="mt-6 flex flex-wrap gap-2">
-                  {project.tags.map((tag) => (
-                    <li key={tag} className="rounded-full bg-background px-3 py-1 text-sm">
-                      {tag}
-                    </li>
-                  ))}
-                </ul>
-                {project.href ? (
-                  <a
-                    href={project.href}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="link-peach mt-6 inline-flex items-center gap-1 self-start font-medium text-forest"
-                  >
-                    {copy.open} {project.title} <ArrowUpRight className="size-4" />
-                  </a>
-                ) : null}
+              <div className="group card-soft card-lift flex w-full flex-col overflow-hidden bg-card">
+                <div
+                  className={cn(
+                    "h-2.5 transition-[filter] duration-[250ms] ease-in-out group-hover:brightness-110 group-hover:saturate-125",
+                    i % 2 === 0 ? "bg-peach" : "bg-sage",
+                  )}
+                />
+                <div className="flex flex-1 flex-col p-8">
+                  <p className="label-caps">{project.kind}</p>
+                  <h3 className="mt-2 text-3xl font-semibold">{project.title}</h3>
+                  <p className="mt-3 max-w-2xl flex-1 leading-relaxed">{project.text}</p>
+                  <ul className="mt-6 flex flex-wrap gap-2">
+                    {project.tags.map((tag) => (
+                      <li key={tag} className="rounded-full bg-background px-3 py-1 text-sm">
+                        {tag}
+                      </li>
+                    ))}
+                  </ul>
+                  {project.href ? (
+                    <a
+                      href={project.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="link-peach mt-6 inline-flex items-center gap-1 self-start font-medium text-forest"
+                    >
+                      {copy.open} {project.title}{" "}
+                      <ArrowUpRight className="size-4 transition-transform duration-[250ms] ease-in-out motion-safe:group-hover:translate-x-1" />
+                    </a>
+                  ) : null}
+                </div>
               </div>
-            </li>
+            </Reveal>
           ))}
         </ul>
       </div>
@@ -383,11 +410,13 @@ export function Contact() {
       <section id="yhteys" className="relative scroll-mt-16 overflow-hidden bg-card">
         <SectionNumber n="06" className="-right-4 top-0 sm:right-6" />
         <div className={cn(container, "relative py-16 sm:py-24")}>
-          <p className="label-caps">{copy.label}</p>
-          <h2 className="mt-4 text-[clamp(3.5rem,12vw,8rem)] font-black leading-[0.95]">
-            {copy.title}
-          </h2>
-          <div className="mt-8 max-w-xl lg:ml-[42%]">
+          <Reveal>
+            <p className="label-caps">{copy.label}</p>
+            <h2 className="mt-4 text-[clamp(3.5rem,12vw,8rem)] font-black leading-[0.95]">
+              {copy.title}
+            </h2>
+          </Reveal>
+          <Reveal delay={0.1} className="mt-8 max-w-xl lg:ml-[42%]">
             <p className="text-lg leading-relaxed">
               <Em text={copy.text} />
             </p>
@@ -405,9 +434,11 @@ export function Contact() {
             <p className="mt-8 break-words text-muted-foreground">
               {copy.location} · {contact.email}
             </p>
-          </div>
+          </Reveal>
         </div>
-        <footer className={cn(container, "border-t border-border py-6 text-sm text-muted-foreground")}>
+        <footer
+          className={cn(container, "border-t border-border py-6 text-sm text-muted-foreground")}
+        >
           {copy.footer}
         </footer>
       </section>

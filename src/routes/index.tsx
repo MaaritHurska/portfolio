@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
+import { CursorGlow } from "@/components/portfolio/motion";
 import {
   About,
   AiHighlight,
@@ -34,6 +35,14 @@ export const Route = createFileRoute("/")({
 function Index() {
   return (
     <div className="min-h-screen overflow-x-clip bg-background">
+      <noscript>
+        <style
+          dangerouslySetInnerHTML={{
+            __html: ".reveal{opacity:1!important;transform:none!important}",
+          }}
+        />
+      </noscript>
+      <CursorGlow />
       <SiteHeader />
       <main>
         <Hero />
