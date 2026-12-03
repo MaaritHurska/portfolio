@@ -435,7 +435,7 @@ export const portfolioPage = {
     tech: ["React", "Vite", "TypeScript", "Lovable", "Claude", "GitHub Pages"],
   },
   intro:
-    "Portfolio rakennettiin iteratiivisesti: sisältö, suunta ja teknologia muuttuivat matkan varrella. Tärkein päätös ei ollut tekninen — se oli valita yksi selkeä ammatillinen viesti kahden kilpailevan profiilin sijaan.",
+    "Portfolio rakennettiin iteratiivisesti. Teknologia vaihtui HTML:stä Reactiin, mutta tärkein muutos oli sisällöllinen: kahden epäselvän profiilin sijaan yksi selkeä suunta. Tekstit kirjoitettiin niin, että ne kertovat rehellisesti mistä tulen ja mihin haluan kehittyä.",
   progress: {
     label: "Aikajana",
     title: "Projektin *kulku*",
@@ -472,11 +472,11 @@ export const portfolioPage = {
     items: [
       {
         title: "Sisältöstrategia",
-        text: "Päätin mitä jätetään pois. Luova puoli, help desk, epäselvät roolit — kaikki pois. Yksi viesti: AI-automaatio ja liiketoimintahyöty.",
+        text: "Karsin pois kaiken, mikä hajotti viestiä. Valitsin yhden suunnan: AI-automaatio ja se, miten teknologia ratkaisee käytännön ongelmia. En lisännyt osaamista, jota minulla ei ole.",
       },
       {
         title: "Tekstit",
-        text: "Kirjoitin About-tekstin useaan kertaan. Tavoite: alanvaihtajan tarina ilman AI-kliseitä. Ei kaksoispisteitä, ei pitkiä ajatusviivoja.",
+        text: "Kirjoitin About-tekstin useaan kertaan, kunnes se kuulosti minulta. Lähtökohtana oli rehellinen tarina: mistä tulen, miten kiinnostus syntyi ja mihin haluan kehittyä.",
       },
       {
         title: "Teknologiavalinnat",
