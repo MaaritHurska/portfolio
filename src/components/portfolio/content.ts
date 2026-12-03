@@ -125,7 +125,7 @@ export const projects = [
     text: "RAG-pohjainen botti, joka hakee vastauksia dokumenteista. Projekti opetti, miten aineiston rakenne vaikuttaa vastausten tarkkuuteen ja miksi pelkkä API-kutsu ei riitä.",
     tags: ["Python", "OpenAI API", "RAG"],
     href: null,
-    detailHref: null,
+    detailHref: "/ai-agentti",
   },
   {
     title: "Kindgarden World",
@@ -540,5 +540,75 @@ export const wowSiivous = {
     { value: "3", label: "uutta palvelusivua" },
     { value: "1", label: "lomake ilman palvelinta" },
     { value: "0", label: "aiempaa indeksointia → Google Search Console" },
+  ],
+} as const;
+
+// Project detail page: /ai-agentti (no public demo, so no external links)
+export const aiAgentti = {
+  meta: {
+    title: "AI-asiakaspalveluagentti — Maarit Hurskainen",
+    description:
+      "RAG-pohjainen agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta.",
+  },
+  back: "← Takaisin",
+  hero: {
+    label: "Projekti",
+    // Soft hyphens (\u00AD) let the long word break on narrow screens instead of overflowing.
+    title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
+    subtitle: "RAG-pohjainen agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta.",
+    techLabel: "Teknologiat",
+    tech: ["Python", "FastAPI", "LangChain", "ChromaDB", "OpenAI"],
+  },
+  intro:
+    "Uudistin AI-asiakaspalveluagentin arkkitehtuurin itsenäisesti. Opin tekemällä: tutkin vaihtoehdot, tein päätökset ja ratkaisin ongelmat itse.",
+  work: {
+    label: "Työvaiheet",
+    title: "Mitä *tein*",
+    steps: [
+      {
+        title: "Arkkitehtuuri",
+        text: "Uudistin alkuperäistä embedding- ja hakuratkaisua. Rakensin dokumenttien indeksointiprosessin Chroma-vektoritietokantaan.",
+      },
+      {
+        title: "API-rajapinnat",
+        text: "Kehitin FastAPI-rajapinnat keskustelua ja tiedonhaun testaamista varten.",
+      },
+      {
+        title: "Ongelmanratkaisu",
+        text: "NumPy-yhteensopivuus, LangChain-pakettien muuttuneet importit, API-avainten lataaminen, promptien syötteet ja dokumenttien kielimetatiedot vaativat selvittämistä ja testaamista.",
+      },
+      {
+        title: "Testaus",
+        text: "Vastasin koodin suorittamisesta, ratkaisujen arvioinnista ja testauksesta läpi projektin.",
+      },
+    ],
+  },
+  ownWork: {
+    label: "Oma osuus",
+    title: "Mitä tein *itse*",
+    items: [
+      {
+        title: "Arkkitehtuurisuunnittelu",
+        text: "Vastasin tavoitteiden määrittelystä ja ratkaisujen arvioinnista. Päätin mitä uudistetaan ja miksi.",
+      },
+      {
+        title: "Tekninen toteutus",
+        text: "Työskentelin itsenäisesti ilman valmista tukiverkostoa. Käytin ChatGPT:tä teknisenä työparina — arkkitehtuurin suunnittelussa, virheiden analysoinnissa ja ratkaisujen puntaroinnissa.",
+      },
+      {
+        title: "Testaus ja verifiointi",
+        text: "Suoritin koodin ja testasin ratkaisut itse. Arvioin tulosten oikeellisuuden ennen hyväksyntää.",
+      },
+      {
+        title: "Ongelmanratkaisu",
+        text: "Jokainen ongelma tuli eteen ensimmäistä kertaa — ja jokainen ratkaistiin. Riippuvuudet, muuttuneet importit, metatiedot. Itsenäinen ongelmanratkaisu oli projektin tärkein taito.",
+      },
+    ],
+  },
+  statsLabel: "Luvut",
+  stats: [
+    { value: "1", label: "RAG-arkkitehtuuri uudistettu" },
+    { value: "3", label: "keskeistä teknologiaa (LangChain, Chroma, FastAPI)" },
+    { value: "∞", label: "yhteensopivuusongelmaa ratkottu" },
   ],
 } as const;

@@ -310,7 +310,12 @@ export function DetailStats({
 }) {
   return (
     <section aria-label={label} className={cn(container, "pb-16 sm:pb-24")}>
-      <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <ul
+        className={cn(
+          "grid gap-6",
+          stats.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2 lg:grid-cols-4",
+        )}
+      >
         {stats.map((stat, i) => (
           <Reveal as="li" key={stat.value} delay={i * 0.1} className="flex">
             <div className="card-soft w-full border-t-4 border-peach bg-card p-7">

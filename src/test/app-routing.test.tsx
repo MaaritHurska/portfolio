@@ -39,4 +39,10 @@ describe("App routing", () => {
 
     expect(router.matchRoutes("/wowsiivous").at(-1)?.routeId).toBe("/wowsiivous");
   });
+
+  it("matches the AI agent project page", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/ai-agentti").at(-1)?.routeId).toBe("/ai-agentti");
+  });
 });

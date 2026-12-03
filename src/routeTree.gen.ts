@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AiAgenttiRouteImport } from './routes/ai-agentti'
 import { Route as KindgardenRouteImport } from './routes/kindgarden'
 import { Route as PortfolioRouteImport } from './routes/portfolio'
 import { Route as RevansklubbenRouteImport } from './routes/revansklubben'
@@ -18,6 +19,11 @@ import { Route as WowsiivousRouteImport } from './routes/wowsiivous'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AiAgenttiRoute = AiAgenttiRouteImport.update({
+  id: '/ai-agentti',
+  path: '/ai-agentti',
   getParentRoute: () => rootRouteImport,
 } as any)
 const KindgardenRoute = KindgardenRouteImport.update({
@@ -43,6 +49,7 @@ const WowsiivousRoute = WowsiivousRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/ai-agentti': typeof AiAgenttiRoute
   '/kindgarden': typeof KindgardenRoute
   '/portfolio': typeof PortfolioRoute
   '/revansklubben': typeof RevansklubbenRoute
@@ -50,6 +57,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/ai-agentti': typeof AiAgenttiRoute
   '/kindgarden': typeof KindgardenRoute
   '/portfolio': typeof PortfolioRoute
   '/revansklubben': typeof RevansklubbenRoute
@@ -58,6 +66,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/ai-agentti': typeof AiAgenttiRoute
   '/kindgarden': typeof KindgardenRoute
   '/portfolio': typeof PortfolioRoute
   '/revansklubben': typeof RevansklubbenRoute
@@ -66,12 +75,24 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/kindgarden' | '/portfolio' | '/revansklubben' | '/wowsiivous'
+    | '/'
+    | '/ai-agentti'
+    | '/kindgarden'
+    | '/portfolio'
+    | '/revansklubben'
+    | '/wowsiivous'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/kindgarden' | '/portfolio' | '/revansklubben' | '/wowsiivous'
+  to:
+    | '/'
+    | '/ai-agentti'
+    | '/kindgarden'
+    | '/portfolio'
+    | '/revansklubben'
+    | '/wowsiivous'
   id:
     | '__root__'
     | '/'
+    | '/ai-agentti'
     | '/kindgarden'
     | '/portfolio'
     | '/revansklubben'
@@ -80,6 +101,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AiAgenttiRoute: typeof AiAgenttiRoute
   KindgardenRoute: typeof KindgardenRoute
   PortfolioRoute: typeof PortfolioRoute
   RevansklubbenRoute: typeof RevansklubbenRoute
@@ -93,6 +115,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ai-agentti': {
+      id: '/ai-agentti'
+      path: '/ai-agentti'
+      fullPath: '/ai-agentti'
+      preLoaderRoute: typeof AiAgenttiRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/kindgarden': {
@@ -128,6 +157,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AiAgenttiRoute: AiAgenttiRoute,
   KindgardenRoute: KindgardenRoute,
   PortfolioRoute: PortfolioRoute,
   RevansklubbenRoute: RevansklubbenRoute,
