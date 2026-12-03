@@ -5,6 +5,7 @@ import {
   About,
   Contact,
   Hero,
+  Process,
   Projects,
   SiteHeader,
   Skills,
@@ -46,6 +47,7 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <Process />
         <Projects />
         <Skills />
         <Timeline />

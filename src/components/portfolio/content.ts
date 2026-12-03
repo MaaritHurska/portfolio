@@ -1,11 +1,13 @@
-export const jobTitles = ["AI-automaatio", "liiketoimintaratkaisut", "käytännön toteutus"] as const;
+export const jobTitles = ["AI-automaatio", "tuoteajattelu", "käytännön toteutus"] as const;
 
 // Words wrapped in *asterisks* are rendered as italic serif emphasis.
 export const hero = {
   label: "Hei, olen",
   firstName: "Maarit",
   lastName: "Hurskainen",
-  tagline: "Opettelen rakentamaan automaatioita, jotka säästävät *ihmisten aikaa*.",
+  statement: "En vain rakenna ratkaisuja. Mietin, *miksi* ne kannattaa rakentaa.",
+  subtitle:
+    "Yhdistän käyttäjän tarpeet, liiketoiminnan ja teknologian. Minua kiinnostaa löytää ongelmia, joihin AI ja automaatio voivat tuoda todellista hyötyä – ja viedä ideat käytännön toteutukseen.",
   primaryCta: "Katso projektit",
   secondaryCta: "Tutustu minuun",
 } as const;
@@ -22,15 +24,28 @@ export const about = {
   ],
   english:
     "I'm a career changer with ten years in customer service and finance. Programming turned into a real interest, and AI automation is where I want to grow. I'm drawn to it as a practical tool for taking repetitive work off people's desks.",
+  approach: {
+    heading: "Ajattelen kokonaisuuksia, rakennan ratkaisuja",
+    paragraphs: [
+      "Minua ei kiinnosta pelkästään se, miten jokin teknisesti toteutetaan. Haluan ymmärtää, kenelle sitä rakennetaan, mitä ongelmaa sillä ratkaistaan ja millainen lopputulos on oikeasti hyödyllinen.",
+      "Omissa projekteissani olen päässyt yhdistämään ideointia, suunnittelua, teknistä toteutusta, testausta ja laadunvarmistusta. Olen huomannut viihtyväni erityisesti siinä vaiheessa, kun irrallisista ideoista pitää muodostaa toimiva kokonaisuus.",
+      "Hyödynnän tekoälyä rakentamisen apuna, mutta en ulkoista sille ajattelua. Testaan, kyseenalaistan ja tarkistan. Teknologia on parhaimmillaan silloin, kun se auttaa tekemään jotain aidosti hyödyllistä.",
+    ],
+  },
   badge: "Valmistunut 2026",
   photoAlt: "Maarit Hurskainen",
 } as const;
 
 export const sectionCopy = {
+  process: {
+    label: "Työtapa",
+    title: "Miten *työskentelen?*",
+  },
   skills: {
     label: "Taidot",
-    title: "Mitä *osaan*",
-    intro: "",
+    title: "Työkalut ja *teknologiat*",
+    intro:
+      "Työkaluja, joita olen käyttänyt opinnoissa, harjoittelussa ja omissa projekteissa. Osa on jo arkikäytössä, osan kanssa olen vasta alussa.",
   },
   timeline: {
     label: "Polku",
@@ -47,8 +62,12 @@ export const sectionCopy = {
   },
   contact: {
     label: "Yhteys",
-    title: "Jutellaan!",
-    text: "Etsin paikkaa, jossa pääsen oppimaan AI-automaatiota ja tekemään sitä oikeiden ongelmien parissa. Myös testaus ja ohjelmistokehitys kiinnostavat. Työskentelen Joensuusta käsin tai etänä.",
+    title: "Rakennetaanko jotain hyödyllistä?",
+    paragraphs: [
+      "Etsin mahdollisuutta päästä kehittämään AI-automaatiota ja ratkaisemaan käytännön liiketoiminnan ongelmia.",
+      "Minua kiinnostavat erityisesti AI:n hyödyntäminen, automaatio ja prosessien kehittäminen. Myös testaus ja ohjelmistokehitys ovat lähellä sydäntäni.",
+      "Olen avoin uusille mahdollisuuksille Joensuussa ja etänä. Jutellaan!",
+    ],
     emailButton: "Sähköposti",
     location: "Joensuu",
     footer: "© 2026 Maarit Hurskainen · Tehty tekoälyn avulla, teen ja kärsivällisyyden voimalla",
@@ -63,19 +82,34 @@ export const navLinks = [
   { href: "#polku", label: "Polku" },
 ] as const;
 
+export const processSteps = [
+  {
+    n: "01",
+    title: "Ymmärrän ongelman",
+    text: "Kenen tarpeesta on kyse ja mitä oikeasti halutaan ratkaista?",
+  },
+  { n: "02", title: "Näen mahdollisuudet", text: "Miten teknologia tai AI voisi auttaa?" },
+  { n: "03", title: "Rakennan ja kokeilen", text: "Vien idean käytäntöön, testaan ja kehitän." },
+  {
+    n: "04",
+    title: "Varmistan laadun",
+    text: "Tarkistan, että ratkaisu toimii ja palvelee tarkoitustaan.",
+  },
+] as const;
+
 export const skillGroups = [
   {
-    title: "AI & automaatio",
+    title: "AI ja automaatio",
     tone: "peach",
-    skills: ["OpenAI API", "Claude", "Python", "RAG-haku", "LangChain", "Prompt-suunnittelu"],
+    skills: ["OpenAI API", "Claude", "Python", "RAG", "LangChain", "Prompt-suunnittelu"],
   },
   {
-    title: "Ohjelmointi",
+    title: "Ohjelmistokehitys",
     tone: "sage",
-    skills: ["Flutter", "React", "JavaScript", "TypeScript", "HTML & CSS", "Git"],
+    skills: ["Flutter", "React", "JavaScript", "TypeScript", "HTML", "CSS", "Git"],
   },
   {
-    title: "Testausautomaatio",
+    title: "Testaus ja laadunvarmistus",
     tone: "peach",
     skills: [
       "Robot Framework",
@@ -122,7 +156,7 @@ export const projects = [
   {
     title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
     kind: "Tekoälyprojekti · Python · OpenAI",
-    text: "RAG-pohjainen demo: agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta. Rakennettu itsenäisesti alusta.",
+    text: "Entä jos yrityksen dokumentaatiolta voisi kysyä vastauksia kuin työkaverilta? Rakensin itsenäisesti AI-agentin, joka hakee vastaukset yrityksen omista dokumenteista.",
     tags: ["Python", "FastAPI", "LangChain", "OpenAI API", "RAG"],
     href: null,
     detailHref: "/ai-agentti",
@@ -130,7 +164,7 @@ export const projects = [
   {
     title: "Kindgarden World",
     kind: "Selainpeli · React · Vite",
-    text: "Joulukalenteripeli, jossa jokainen hyvä teko tuo talviseen puutarhaan valoa. Ideasta julkaisuun kuukaudessa tekoälyn kanssa, mutta omilla päätöksillä.",
+    text: "Voiko joulukalenteri saada ihmisen tekemään pieniä hyviä tekoja? Suunnittelin ja julkaisin kuukaudessa pelin, jossa jokainen hyvä teko tuo talviseen puutarhaan uuden palan valoa. Tekoäly auttoi rakentamisessa, mutta ideat ja päätökset olivat omiani.",
     tags: ["React", "Vite", "TypeScript", "PWA"],
     href: "https://kindgardenworld.com",
     detailHref: "/kindgarden",
@@ -138,26 +172,26 @@ export const projects = [
   {
     title: "Revansklubben",
     kind: "Flutter-sovellus · Firebase",
-    text: "Mobiilisovellus tietovisaklubille. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Kolme App Store -hylkäystä, viisi Firestore-tietoturvakorjausta, julkaistu web-sovelluksena.",
+    text: "Kolme App Store -hylkäystä. Viisi tietoturvakorjausta. Lopulta toimiva web-sovellus. Rakensin tietovisaklubille sovelluksen ja opin, miksi toimivuus pitää todentaa — ei vain luottaa siihen, että koodi näyttää oikealta.",
     tags: ["Flutter", "Dart"],
     href: null,
     detailHref: "/revansklubben",
   },
   {
-    title: "Tämä sivusto",
-    kind: "Portfolio",
-    text: "Portfolio, jonka rakensin tekoälyn avulla Lovablella ja Claude Codella. Sisältö, suunta ja päätökset ovat omiani.",
-    tags: ["React", "TypeScript", "Tailwind"],
-    href: null,
-    detailHref: "/portfolio",
-  },
-  {
     title: "WOW! Siivous",
     kind: "Yrityksen verkkosivut",
-    text: "Selkeät verkkosivut siivousyritykselle. Asiakas löytää palvelut ja yhteystiedot helposti.",
+    text: "Miten pieni siivousyritys erottuu verkossa? Suunnittelin yritykselle nimen, brändi-ilmeen ja verkkosivut. Kehitin sivustoa edelleen selkeyttämällä palveluita, yhteydenottoa ja hakukonenäkyvyyttä.",
     tags: ["Web-suunnittelu", "HTML & CSS"],
     href: "https://wowsiivous.fi",
     detailHref: "/wowsiivous",
+  },
+  {
+    title: "Tämä sivusto",
+    kind: "Portfolio",
+    text: "Miten rakennetaan portfolio, joka kertoo yhdellä silmäyksellä, kuka olet ja mihin haluat kehittyä? Uudistin sivuston rakenteen, sisällön ja visuaalisen ilmeen tekoälyn avulla. Suunta ja päätökset olivat omiani.",
+    tags: ["React", "TypeScript", "Tailwind"],
+    href: null,
+    detailHref: "/portfolio",
   },
 ] as const;
 

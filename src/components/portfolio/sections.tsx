@@ -10,6 +10,7 @@ import {
   hero,
   jobTitles,
   navLinks,
+  processSteps,
   projects,
   sectionCopy,
   skillGroups,
@@ -160,9 +161,10 @@ export function Hero() {
         <div className="mt-10 max-w-xl sm:mt-14 lg:ml-[42%]">
           <div className="enter-fade [--enter-delay:0.5s]">
             <RotatingTitles titles={jobTitles} />
-            <p className="mt-5 text-xl leading-relaxed text-foreground/85">
-              <Em text={hero.tagline} />
+            <p className="mt-5 text-2xl font-semibold leading-snug">
+              <Em text={hero.statement} />
             </p>
+            <p className="mt-4 text-lg leading-relaxed text-foreground/85">{hero.subtitle}</p>
           </div>
           <div className="enter-fade mt-9 flex flex-wrap gap-4 [--enter-delay:0.65s]">
             <PillLink href="#projektit" tone="peach">
@@ -223,6 +225,38 @@ export function About() {
             {about.badge}
           </div>
         </Reveal>
+
+        {/* Second row, under the story: the photo stays beside the original text. */}
+        <Reveal className="md:col-start-1">
+          <h3 className="text-3xl font-semibold leading-tight">{about.approach.heading}</h3>
+          <div className="mt-6 max-w-xl space-y-5 text-lg leading-relaxed">
+            {about.approach.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  );
+}
+
+export function Process() {
+  const copy = sectionCopy.process;
+  return (
+    <section id="tyotapa" className="relative scroll-mt-16">
+      <div className={cn(container, "relative pb-8 pt-4 sm:pb-12")}>
+        <SectionHeading label={copy.label} title={copy.title} />
+        <ol className="mt-12 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+          {processSteps.map((step, i) => (
+            <Reveal as="li" key={step.n} delay={i * 0.1} className="border-t-2 border-sage/50 pt-6">
+              <span aria-hidden="true" className="font-serif text-4xl italic text-peach">
+                {step.n}
+              </span>
+              <h3 className="mt-3 text-2xl font-semibold">{step.title}</h3>
+              <p className="mt-2 leading-relaxed text-muted-foreground">{step.text}</p>
+            </Reveal>
+          ))}
+        </ol>
       </div>
     </section>
   );
@@ -404,14 +438,19 @@ export function Contact() {
         <div className={cn(container, "relative py-16 sm:py-24")}>
           <Reveal>
             <p className="label-caps">{copy.label}</p>
-            <h2 className="mt-4 text-[clamp(3.5rem,12vw,8rem)] font-black leading-[0.95]">
+            {/* Smaller than the old one-word title so the long question fits on phones. */}
+            <h2 className="mt-4 max-w-5xl text-[clamp(2.5rem,8vw,6rem)] font-black leading-[0.95]">
               {copy.title}
             </h2>
           </Reveal>
           <Reveal delay={0.1} className="mt-8 max-w-xl lg:ml-[42%]">
-            <p className="text-lg leading-relaxed">
-              <Em text={copy.text} />
-            </p>
+            <div className="space-y-5 text-lg leading-relaxed">
+              {copy.paragraphs.map((paragraph) => (
+                <p key={paragraph}>
+                  <Em text={paragraph} />
+                </p>
+              ))}
+            </div>
             <div className="mt-9 flex flex-wrap gap-4">
               <PillLink href={`mailto:${contact.email}`} tone="peach">
                 {copy.emailButton}
