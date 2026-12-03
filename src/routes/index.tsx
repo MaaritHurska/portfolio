@@ -12,9 +12,9 @@ import {
   Timeline,
 } from "@/components/portfolio/sections";
 
-const title = "Maarit Hurskainen — kehittäjä ja luova tekijä";
+const title = "Maarit Hurskainen · AI-automaatio";
 const description =
-  "Rakennan ratkaisuja, joissa tekoäly tekee oikeaa työtä. AI-automaatio, mobiilikehitys, testausautomaatio ja web-kehitys.";
+  "Alanvaihtaja, joka opettelee rakentamaan AI-automaatiota, josta on yritykselle oikeaa hyötyä. AI liike-elämässä -opinnot OAMKissa alkavat tammikuussa 2027.";
 
 // The home route ships no og:image, so serve-time hosting can inject the
 // project's social preview (explicit og:image or latest screenshot).
