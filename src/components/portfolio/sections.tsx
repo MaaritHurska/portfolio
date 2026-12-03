@@ -239,7 +239,11 @@ export function Skills() {
           <SectionHeading label={copy.label} title={copy.title} intro={copy.intro} />
           <div className="mt-14 grid gap-6 sm:grid-cols-2">
             {skillGroups.map((group, i) => (
-              <Reveal key={group.title} delay={i * 0.1} className="flex">
+              <Reveal
+                key={group.title}
+                delay={i * 0.1}
+                className={cn("flex", skillGroups.length % 2 === 1 && "sm:last:col-span-2")}
+              >
                 <div className="card-soft w-full bg-background p-8">
                   <h3 className="text-2xl font-semibold">{group.title}</h3>
                   <ul className="mt-5 flex flex-wrap gap-2">
@@ -263,7 +267,7 @@ export function Skills() {
           </div>
         </div>
       </section>
-      <Wave flip className="-mt-px text-card" />
+      {/* No bottom wave: the Polku section continues on the same card background. */}
     </div>
   );
 }
@@ -272,7 +276,6 @@ export function Timeline() {
   const copy = sectionCopy.timeline;
   return (
     <div>
-      <Wave className="-mb-px text-card" />
       <section id="polku" className="relative scroll-mt-16 overflow-hidden bg-card">
         <SectionNumber n="04" className="-right-4 top-0 sm:right-6" />
         <div
