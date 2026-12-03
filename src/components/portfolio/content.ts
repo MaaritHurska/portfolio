@@ -590,7 +590,7 @@ export const aiAgentti = {
     items: [
       {
         title: "Arkkitehtuurisuunnittelu",
-        text: "Vastasin tavoitteiden määrittelystä ja ratkaisujen arvioinnista. Päätin mitä uudistetaan ja miksi.",
+        text: "Vastasin tavoitteiden määrittelystä ja ratkaisujen arvioinnista. Päätin mitä rakennetaan ja miksi.",
       },
       {
         title: "Tekninen toteutus",
