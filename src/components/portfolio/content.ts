@@ -41,7 +41,8 @@ export const sectionCopy = {
   ai: {
     label: "TEKOÄLY & TULEVAISUUS",
     title: "Vähemmän rutiinia. Enemmän mahdollisuuksia.",
-    intro: "Tekoäly kiinnostaa minua, koska se voi muuttaa paitsi työn tekemistä myös sitä, mihin ihmiset pystyvät.",
+    intro:
+      "Tekoäly kiinnostaa minua, koska se voi muuttaa paitsi työn tekemistä myös sitä, mihin ihmiset pystyvät.",
   },
   timeline: {
     label: "Polku",
@@ -54,6 +55,7 @@ export const sectionCopy = {
     title: "Asioita, joita olen *rakentanut*",
     intro: "Sovelluksia, pelejä ja verkkosivuja — osa työksi, osa ilosta.",
     open: "Avaa",
+    readMore: "Lue lisää",
   },
   contact: {
     label: "Yhteys",
@@ -87,7 +89,13 @@ export const skillGroups = [
   {
     title: "Testausautomaatio",
     tone: "peach",
-    skills: ["Robot Framework", "Playwright", "Manuaalinen testaus", "Testitapaukset", "Bugiraportointi"],
+    skills: [
+      "Robot Framework",
+      "Playwright",
+      "Manuaalinen testaus",
+      "Testitapaukset",
+      "Bugiraportointi",
+    ],
   },
   {
     title: "IT-tuki",
@@ -153,6 +161,7 @@ export const projects = [
     text: "Lämmin, käsintehdyn tuntuinen portfolio, joka näyttää minulta eikä mallipohjalta.",
     tags: ["React", "TypeScript", "Tailwind"],
     href: null,
+    detailHref: null,
   },
   {
     title: "Revansklubben",
@@ -160,6 +169,7 @@ export const projects = [
     text: "Mobiilisovellus tietovisaklubille. iOS, Android ja selain. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Viety App Store -reviewiin asti.",
     tags: ["Flutter", "Dart"],
     href: null,
+    detailHref: null,
   },
   {
     title: "Kindgarden World",
@@ -167,6 +177,7 @@ export const projects = [
     text: "Joulukalenteripeli, jossa jokainen luukku kasvattaa talvipuutarhaa hyvällä teolla. Kaksikielinen, selainpohjainen, ei palvelinriippuvuuksia.",
     tags: ["JavaScript", "Pelisuunnittelu", "Kuvitus"],
     href: "https://kindgardenworld.com",
+    detailHref: "/kindgarden",
   },
   {
     title: "AI-chatbot",
@@ -174,6 +185,7 @@ export const projects = [
     text: "RAG-pohjainen botti, joka hakee vastauksia dokumenteista. Projekti opetti, miten aineiston rakenne vaikuttaa vastausten tarkkuuteen — ja miksi pelkkä API-kutsu ei riitä.",
     tags: ["Tekoäly", "Kehotteet"],
     href: null,
+    detailHref: null,
   },
   {
     title: "WOW! Siivous",
@@ -181,6 +193,7 @@ export const projects = [
     text: "Selkeät ja raikkaat verkkosivut siivousyritykselle — helppo löytää palvelut ja ottaa yhteyttä.",
     tags: ["Web-suunnittelu", "HTML & CSS"],
     href: "https://wowsiivous.fi",
+    detailHref: null,
   },
 ] as const;
 
@@ -188,4 +201,134 @@ export const contact = {
   email: "maarit.hurskainen@icloud.com",
   linkedin: "https://www.linkedin.com/in/maarit-hurskainen-8a227b335/",
   github: "https://github.com/MaaritHurska/maarithurska.github.io",
+} as const;
+
+// Project detail page: /kindgarden
+export const kindgarden = {
+  meta: {
+    title: "Kindgarden World — Maarit Hurskainen",
+    description:
+      "Hyvän teon joulukalenteri ideasta julkaisuun kuukaudessa – tekoälyn kanssa, mutta omilla päätöksillä.",
+  },
+  back: "← Takaisin portfolioon",
+  hero: {
+    label: "Projekti",
+    title: "Kindgarden World",
+    subtitle: "Ideasta julkaisuun kuukaudessa – tekoälyn kanssa, mutta omilla päätöksillä.",
+    primary: {
+      label: "Avaa joulukalenteri",
+      href: "https://hyvan-teon-joulukalenteri.netlify.app",
+    },
+    secondary: { label: "Kindgarden World", href: "https://kind-garden-world.netlify.app" },
+    meta: [
+      "Roolini: tuoteomistaja, suunnittelija, sisällöntuottaja ja testaaja",
+      "Teknologiat: React · TypeScript · Vite · PWA · Netlify · Playwright · Vitest",
+    ],
+  },
+  intro:
+    "Selainpohjainen joulukalenteri, jossa jokainen pieni hyvä teko tuo talviseen japanilaiseen puutarhaan valoa. Jouluaattona puutarha on valmis. Kaksikielinen (fi/en), toimii ilman palvelinta ja ilman verkkoa, ja sen voi lisätä puhelimen aloitusnäyttöön.",
+  background: {
+    label: "Tausta",
+    title: "Lähtökohta",
+    text: "Halusin tehdä pelin, joka saa tekemään hyvää oikeassa elämässä – ilman kilpailua, pisteitä tai syyllisyyttä. Marraskuun alussa suunnittelin hyvän teon puutarhaa App Storeen. Kesken työn syntyi idea: sama ajatus joulukalenterina, valmiina 1.12.",
+  },
+  progress: {
+    label: "Aikajana",
+    title: "Miten projekti *eteni*",
+    steps: [
+      {
+        date: "2.–23.11.",
+        title: "Perusta",
+        text: "Määrittelin pelin periaatteet ja kategoriat, valitsin japanilaisen puutarhan teeman ja kokosin testaajat. Rakensimme puutarhapelin demon ja ensimmäisen testikierroksen.",
+      },
+      {
+        date: "26.11.",
+        title: "Joulukalenterin idea",
+        text: "Kokeilin useita malleja ja valitsin kahden maalauksen paljastuksen: tyhjä talvipuutarha, jonka alta jokainen teko paljastaa palan valmista joulupuutarhaa.",
+      },
+      {
+        date: "27.–29.11.",
+        title: "Julkinen versio",
+        text: "Päätin tehdä oman julkisen sivun ilman kirjautumista. Tietosuoja suunniteltiin alusta asti: tiedot pysyvät pelaajan omassa laitteessa.",
+      },
+      {
+        date: "30.11.",
+        title: "Tehtävien hionta ja julkaisu",
+        text: "Kävin kaikki tehtävät läpi ja karsin ne, jotka voisivat tuntua pahalta tai vaatia paljon.",
+      },
+      {
+        date: "1.–2.12.",
+        title: "Kalenteri aukeaa",
+        text: "Testaajien ja omien havaintojeni pohjalta korjattiin mobiilinäkymä, asennusohje, arvonta ja visuaaliset yksityiskohdat.",
+      },
+      {
+        date: "3.12.",
+        title: "Vakaa versio",
+        text: "Koodi siivottiin, ja jokaisen julkaisun alla on nyt automaattiset testit ja kuvavertailu.",
+      },
+    ],
+  },
+  decisions: {
+    label: "Valinnat",
+    title: "Päätöksiä, joista olen *ylpeä*",
+    items: [
+      {
+        title: "Ei syyllisyyttä",
+        text: "Poistin tehtävät, jotka olettavat jotain pelaajasta tai voivat herättää ikäviä tunteita. Tilalle kiitollisuutta ja pieniä, helppoja tekoja.",
+      },
+      {
+        title: "Kasvokkain, ei etänä",
+        text: "Peli ohjaa tekemään hyvää oikeille ihmisille, ei ruudun kautta.",
+      },
+      {
+        title: "Myös yksin pelaavalle",
+        text: "Kun kysyin, miltä peli tuntuu yksinäisestä ihmisestä, huomasimme, että moni teko vaatii läheisiä. Siksi pelissä on tila, jossa tehtävät eivät muistuta siitä, mitä puuttuu.",
+      },
+      {
+        title: "Itselle kuuluu myös hyvää",
+        text: "Joulun alla kalenteri ohjaa pysähtymään: talvipäivänseisauksena ulos valoon, aatonaattona karsimaan tehtävälistaa, jouluaattona antamaan keskeneräisen odottaa.",
+      },
+      {
+        title: "Yllätys suojataan",
+        text: "Valmista puutarhaa ei näy missään ennen kuin pelaaja on sen ansainnut. Automaattinen testi estää sen vuotamisen.",
+      },
+    ],
+  },
+  roles: {
+    label: "Yhteistyö",
+    title: "Työnjako",
+    me: "Minä",
+    ai: "Tekoäly",
+    rows: [
+      [
+        "Idea, periaatteet ja kaikki tuotepäätökset",
+        "Vaihtoehdot ja suunnitelmat päätösten tueksi",
+      ],
+      ["Tehtävien lopullinen valinta ja kieliasu", "Sisältöluonnokset ja käännökset"],
+      ["Kuvien ideointi ja valinta", "Kuvien tuottaminen (Gemini, ChatGPT, Lovable)"],
+      [
+        "Testaus puhelimilla, vikojen löytäminen",
+        "Koodi, automaattiset testit ja julkaisut (Claude Code)",
+      ],
+      ["Testaajat, palaute ja markkinointi", "Ohjeet ja tarkistuslistat"],
+    ],
+  },
+  learnings: {
+    label: "Oivallukset",
+    title: "Mitä *opin*",
+    items: [
+      "Tekoäly on nopea, mutta laatu syntyy päätöksistä. Moni ratkaiseva korjaus lähti siitä, että katsoin peliä pelaajan silmin.",
+      "Yksi muutos kerrallaan. Opin pilkkomaan työn pieniin, testattuihin vaiheisiin ja pyytämään siivouksen ajoissa.",
+      "Testit ja kuvavertailu suojaavat. Automaattiset testit paljastavat sivuvaikutukset ennen kuin pelaajat näkevät ne.",
+      "Dokumentointi kannattaa. Kun päätökset kirjataan jatkuvasti, tekoäly pystyy jatkamaan työtä keskustelusta toiseen.",
+      "Pienet sanat ratkaisevat. *Ei nyt* ainoana painikkeena ohjaa jättämään asian tekemättä; *Selvä* ohjaa eteenpäin.",
+    ],
+  },
+  stats: [
+    { value: "~1 kuukausi", label: "ideasta julkaisuun" },
+    { value: "24 luukkua", label: "92 hyvää tekoa" },
+    { value: "300+", label: "automaattista testiä" },
+    { value: "0", label: "palvelimia, kirjautumisia tai evästeitä" },
+  ],
+  statsLabel: "Luvut",
 } as const;

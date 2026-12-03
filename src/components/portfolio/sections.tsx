@@ -1,4 +1,5 @@
-import { ArrowUpRight } from "lucide-react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/utils";
@@ -22,10 +23,10 @@ import { RotatingTitles } from "./rotating-titles";
 // Served from public/ so the photo loads on any static host (GitHub Pages), not only on Lovable.
 const portraitSrc = "/kuvat/profiilikuva_maarit_hurskainen.jpg";
 
-const container = "mx-auto w-full max-w-6xl px-5 sm:px-8";
+export const container = "mx-auto w-full max-w-6xl px-5 sm:px-8";
 
 /** Renders *starred* words as italic serif emphasis. */
-function Em({ text }: { text: string }) {
+export function Em({ text }: { text: string }) {
   return (
     <>
       {text.split("*").map((part, i) =>
@@ -41,7 +42,7 @@ function Em({ text }: { text: string }) {
   );
 }
 
-function SectionNumber({ n, className }: { n: string; className?: string }) {
+export function SectionNumber({ n, className }: { n: string; className?: string }) {
   return (
     <span
       aria-hidden="true"
@@ -52,7 +53,15 @@ function SectionNumber({ n, className }: { n: string; className?: string }) {
   );
 }
 
-function SectionHeading({ label, title, intro }: { label: string; title: string; intro?: string }) {
+export function SectionHeading({
+  label,
+  title,
+  intro,
+}: {
+  label: string;
+  title: string;
+  intro?: string;
+}) {
   return (
     <Reveal className="grid items-end gap-6 lg:grid-cols-[1.25fr_0.75fr] lg:gap-16">
       <div>
@@ -66,7 +75,7 @@ function SectionHeading({ label, title, intro }: { label: string; title: string;
   );
 }
 
-function PillLink({
+export function PillLink({
   href,
   tone,
   children,
@@ -383,16 +392,30 @@ export function Projects() {
                       </li>
                     ))}
                   </ul>
-                  {project.href ? (
-                    <a
-                      href={project.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="link-peach mt-6 inline-flex items-center gap-1 self-start font-medium text-forest"
-                    >
-                      {copy.open} {project.title}{" "}
-                      <ArrowUpRight className="size-4 transition-transform duration-[250ms] ease-in-out motion-safe:group-hover:translate-x-1" />
-                    </a>
+                  {project.href || project.detailHref ? (
+                    <div className="mt-6 flex flex-wrap gap-x-6 gap-y-3">
+                      {project.detailHref ? (
+                        <Link
+                          to={project.detailHref}
+                          className="link-peach inline-flex items-center gap-1 font-medium text-forest"
+                        >
+                          {copy.readMore}
+                          <span className="sr-only">: {project.title}</span>
+                          <ArrowRight className="size-4" aria-hidden="true" />
+                        </Link>
+                      ) : null}
+                      {project.href ? (
+                        <a
+                          href={project.href}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="link-peach inline-flex items-center gap-1 font-medium text-forest"
+                        >
+                          {copy.open} {project.title}{" "}
+                          <ArrowUpRight className="size-4 transition-transform duration-[250ms] ease-in-out motion-safe:group-hover:translate-x-1" />
+                        </a>
+                      ) : null}
+                    </div>
                   ) : null}
                 </div>
               </div>

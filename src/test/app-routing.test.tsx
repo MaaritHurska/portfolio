@@ -14,4 +14,11 @@ describe("App routing", () => {
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
   });
+
+  it("matches the Kindgarden World project page", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/kindgarden").at(-1)?.routeId).toBe("/kindgarden");
+    expect(router.matchRoutes("/kindgarden/").at(-1)?.routeId).toBe("/kindgarden");
+  });
 });
