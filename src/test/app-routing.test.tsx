@@ -21,4 +21,10 @@ describe("App routing", () => {
     expect(router.matchRoutes("/kindgarden").at(-1)?.routeId).toBe("/kindgarden");
     expect(router.matchRoutes("/kindgarden/").at(-1)?.routeId).toBe("/kindgarden");
   });
+
+  it("matches the Revansklubben project page", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/revansklubben").at(-1)?.routeId).toBe("/revansklubben");
+  });
 });

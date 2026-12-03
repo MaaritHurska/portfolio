@@ -1,18 +1,17 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { kindgarden } from "@/components/portfolio/content";
+import { DetailLearnings, DetailRoles } from "@/components/portfolio/kindgarden";
 import {
-  DetailDecisions,
+  DetailCards,
   DetailFooter,
-  DetailHeader,
   DetailHero,
   DetailIntro,
-  DetailLearnings,
-  DetailRoles,
+  DetailPage,
   DetailStats,
   DetailTimeline,
-} from "@/components/portfolio/kindgarden";
-import { CursorGlow } from "@/components/portfolio/motion";
+  MetaLines,
+} from "@/components/portfolio/project-detail";
 
 const { title, description } = kindgarden.meta;
 
@@ -31,27 +30,44 @@ export const Route = createFileRoute("/kindgarden")({
 });
 
 function KindgardenPage() {
+  const { hero, background, progress, decisions } = kindgarden;
   return (
-    <div className="min-h-screen overflow-x-clip bg-background">
-      <noscript>
-        <style
-          dangerouslySetInnerHTML={{
-            __html: ".reveal{opacity:1!important;transform:none!important}",
-          }}
-        />
-      </noscript>
-      <CursorGlow />
-      <DetailHeader />
+    <DetailPage back={kindgarden.back}>
       <main>
-        <DetailHero />
-        <DetailIntro />
-        <DetailTimeline />
-        <DetailDecisions />
+        <DetailHero
+          label={hero.label}
+          title={hero.title}
+          subtitle={hero.subtitle}
+          back={kindgarden.back}
+          primary={hero.primary}
+          secondary={hero.secondary}
+        >
+          <MetaLines lines={hero.meta} />
+        </DetailHero>
+        <DetailIntro
+          n="01"
+          intro={kindgarden.intro}
+          label={background.label}
+          title={background.title}
+          text={background.text}
+        />
+        <DetailTimeline
+          n="02"
+          label={progress.label}
+          title={progress.title}
+          steps={progress.steps}
+        />
+        <DetailCards
+          n="03"
+          label={decisions.label}
+          title={decisions.title}
+          items={decisions.items}
+        />
         <DetailRoles />
         <DetailLearnings />
-        <DetailStats />
+        <DetailStats label={kindgarden.statsLabel} stats={kindgarden.stats} />
       </main>
-      <DetailFooter />
-    </div>
+      <DetailFooter cta={hero.primary} back={kindgarden.back} />
+    </DetailPage>
   );
 }

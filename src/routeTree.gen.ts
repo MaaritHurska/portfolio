@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as KindgardenRouteImport } from './routes/kindgarden'
+import { Route as RevansklubbenRouteImport } from './routes/revansklubben'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,31 +23,40 @@ const KindgardenRoute = KindgardenRouteImport.update({
   path: '/kindgarden',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RevansklubbenRoute = RevansklubbenRouteImport.update({
+  id: '/revansklubben',
+  path: '/revansklubben',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/kindgarden': typeof KindgardenRoute
+  '/revansklubben': typeof RevansklubbenRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/kindgarden': typeof KindgardenRoute
+  '/revansklubben': typeof RevansklubbenRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/kindgarden': typeof KindgardenRoute
+  '/revansklubben': typeof RevansklubbenRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/kindgarden'
+  fullPaths: '/' | '/kindgarden' | '/revansklubben'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/kindgarden'
-  id: '__root__' | '/' | '/kindgarden'
+  to: '/' | '/kindgarden' | '/revansklubben'
+  id: '__root__' | '/' | '/kindgarden' | '/revansklubben'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   KindgardenRoute: typeof KindgardenRoute
+  RevansklubbenRoute: typeof RevansklubbenRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -65,12 +75,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KindgardenRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/revansklubben': {
+      id: '/revansklubben'
+      path: '/revansklubben'
+      fullPath: '/revansklubben'
+      preLoaderRoute: typeof RevansklubbenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   KindgardenRoute: KindgardenRoute,
+  RevansklubbenRoute: RevansklubbenRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

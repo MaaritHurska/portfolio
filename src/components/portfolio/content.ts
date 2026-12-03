@@ -169,7 +169,7 @@ export const projects = [
     text: "Mobiilisovellus tietovisaklubille. iOS, Android ja selain. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Viety App Store -reviewiin asti.",
     tags: ["Flutter", "Dart"],
     href: null,
-    detailHref: null,
+    detailHref: "/revansklubben",
   },
   {
     title: "Kindgarden World",
@@ -331,4 +331,93 @@ export const kindgarden = {
     { value: "0", label: "palvelimia, kirjautumisia tai evästeitä" },
   ],
   statsLabel: "Luvut",
+} as const;
+
+// Project detail page: /revansklubben
+// Keep the facts straight: the app is not in the App Store, and the Android version is unfinished.
+export const revansklubben = {
+  meta: {
+    title: "Revansklubben — Maarit Hurskainen",
+    description: "Flutter-sovellus kolmen App Store -hylkäyksen kautta web-sovellukseksi.",
+  },
+  back: "← Takaisin",
+  hero: {
+    label: "Projekti",
+    title: "Revansklubben",
+    subtitle: "Flutter-sovellus kolmen App Store -hylkäyksen kautta web-sovellukseksi.",
+    webApp: { label: "Avaa web-versio", href: "https://revansklubben-dev.web.app/" },
+    techLabel: "Teknologiat",
+    tech: ["Flutter", "Firebase Auth", "Firestore", "Riverpod", "Jest", "Firebase Emulator"],
+  },
+  intro:
+    "Revansklubben on mobiilisovellus tietovisaklubin pisteiden ja peli-iltojen seurantaan. Rakensin sen AI-avusteisesti: vastasin kaikista päätöksistä, testauksesta ja julkaisuprosessista. Tekoäly kirjoitti koodin, minä ymmärsin sen ja päätin mitä tehdään.",
+  features: {
+    label: "Sovellus",
+    title: "Mitä sovellus tekee",
+    text: "Jäsenet liittyvät kutsukoodilla ja kirjautuvat henkilökohtaisesti. Sovellus hallinnoi peli-iltoja, kierroskohtaista pisteiden kirjausta ja automaattista pistelaskentaa. Kausikohtaiset tulostaulut ja animoitu pistemäärän palaute. Toimii iOS:llä ja selaimessa.",
+  },
+  progress: {
+    label: "Aikajana",
+    title: "Projektin *kulku*",
+    steps: [
+      {
+        date: "Ennen 20.8.2026",
+        title: "Sovellus rakennettu",
+        text: "Flutter, Firebase Auth, Firestore, Riverpod, kutsukoodijärjestelmä. Ensimmäinen build App Store Connectiin.",
+      },
+      {
+        date: "21.8.2026",
+        title: "1. hylkäys",
+        badge: "Hylkäys",
+        text: "Kuvakaappauksissa näkyi vain kirjautumissivu. Apple tulkitsi sovelluksen organisaation sisäiseksi. Perustelukirje, Firestore-tietoturva perusteellisesti uuteen — viisi aukkoa suljettu, seitsemän automaattitestiä kirjoitettu.",
+      },
+      {
+        date: "31.8.–1.9.2026",
+        title: "2. hylkäys",
+        badge: "Hylkäys",
+        text: "Apple vaati tilin poisto-toiminnon. Testasin poiston käsin — löysin Firestore-säännön virheen, jonka sekä Claude että Claude Code olivat pitäneet toimivana.",
+      },
+      {
+        date: "3.9.2026",
+        title: "3. hylkäys",
+        badge: "Hylkäys",
+        text: "Apple: käyttäjäkunta liian suppea App Storeen. Ehdotus: Ad Hoc tai web-sovellus. Valitsin web-sovelluksen.",
+      },
+      {
+        date: "Syyskuu 2026",
+        title: "Web-versio",
+        text: "Flutter Web, Firebase Hosting, käyttöohje klubilaisille. Sovellus julkaistu ja käytössä.",
+      },
+    ],
+  },
+  ownWork: {
+    label: "Oma osuus",
+    title: "Mitä tein *itse*",
+    items: [
+      {
+        title: "Testaus",
+        text: "Testasin tilin poiston käsin ja löysin Firestore-säännön virheen, jonka tekoäly oli pitänyt toimivana. Tärkein yksittäinen löytö projektissa.",
+      },
+      {
+        title: "Päätökset",
+        text: "Kaikki tuotepäätökset: ulkoasu, App Store Connect, jakelutapa, web-siirtymä.",
+      },
+      {
+        title: "Julkaisuprosessi",
+        text: "Kolme hylkäyskierrosta, Applen vastaukset, buildit ja kuvakaappaukset.",
+      },
+      {
+        title: "Laadunvarmistus",
+        text: "Tekstien johdonmukaisuus tarkistettu ennen jokaista lähetystä.",
+      },
+    ],
+  },
+  statsLabel: "Luvut",
+  stats: [
+    { value: "3", label: "App Store -hylkäystä" },
+    { value: "5", label: "Firestore-korjausta" },
+    { value: "7/7", label: "automaattitestiä" },
+    { value: "3 alustaa", label: "iOS · Android* · web" },
+  ],
+  statsNote: "* Android-versio kesken",
 } as const;
