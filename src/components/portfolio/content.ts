@@ -1,8 +1,4 @@
-export const jobTitles = [
-  "AI-automaatio",
-  "testausautomaatio",
-  "tekoälyavusteinen kehitys",
-] as const;
+export const jobTitles = ["AI-automaatio", "liiketoimintaratkaisut", "käytännön toteutus"] as const;
 
 // Words wrapped in *asterisks* are rendered as italic serif emphasis.
 export const hero = {
@@ -35,12 +31,6 @@ export const sectionCopy = {
     label: "Taidot",
     title: "Mitä *osaan*",
     intro: "",
-  },
-  ai: {
-    label: "Tekoäly & automaatio",
-    title: "Vähemmän rutiinia. Enemmän mahdollisuuksia.",
-    intro:
-      "Minua kiinnostaa, miten tekoäly ja automaatio voivat tehdä työstä sujuvampaa. Lähden liikkeelle käytännöstä. Missä aikaa kuluu turhaan, ja mitä sille voisi tehdä?",
   },
   timeline: {
     label: "Polku",
@@ -95,30 +85,6 @@ export const skillGroups = [
       "Bugiraportointi",
     ],
   },
-  {
-    title: "Työkalut ja ympäristöt",
-    tone: "sage",
-    skills: ["Windows", "Microsoft 365", "Verkot"],
-  },
-] as const;
-
-export const aiPoints = [
-  {
-    title: "Rutiinit koneelle",
-    text: "Toistuvat tehtävät, kuten tietojen siirtely ja tarkistukset, sopivat hyvin automatisoitaviksi. Silloin ihmisille jää aikaa työhön, joka vaatii harkintaa.",
-  },
-  {
-    title: "Hyöty ratkaisee",
-    text: "Hyvä automaatio säästää aikaa, vähentää virheitä tai parantaa palvelua. Pelkkä uusi työkalu ei vielä riitä.",
-  },
-  {
-    title: "Kokeilemalla ymmärrykseen",
-    text: "Opettelen tekemällä. Olen rakentanut RAG-pohjaisen chatbotin ja tehnyt harjoittelussa botteja OpenAI API:lla.",
-  },
-  {
-    title: "Teknologia ihmisen puolella",
-    text: "Tekoälyn pitää auttaa ihmisiä. Vastuu, harkinta ja kriittinen ajattelu kuuluvat edelleen ihmiselle.",
-  },
 ] as const;
 
 export const timeline = [
@@ -165,14 +131,14 @@ export const projects = [
     title: "Kindgarden World",
     kind: "Selainpeli · React · Vite",
     text: "Joulukalenteripeli, jossa jokainen hyvä teko tuo talviseen puutarhaan valoa. Ideasta julkaisuun kuukaudessa tekoälyn kanssa, mutta omilla päätöksillä.",
-    tags: ["TypeScript", "Pelisuunnittelu", "Testausautomaatio"],
+    tags: ["React", "Vite", "TypeScript", "PWA"],
     href: "https://kindgardenworld.com",
     detailHref: "/kindgarden",
   },
   {
     title: "Revansklubben",
     kind: "Flutter-sovellus · Firebase",
-    text: "Sovellus tietovisaklubin pisteiden ja peli-iltojen seurantaan. Rakensin sen tekoälyn avustuksella ja vastasin päätöksistä, testauksesta ja julkaisusta. Kolmen App Store -hylkäyksen jälkeen siitä tuli web-sovellus.",
+    text: "Mobiilisovellus tietovisaklubille. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Kolme App Store -hylkäystä, viisi Firestore-tietoturvakorjausta, julkaistu web-sovelluksena.",
     tags: ["Flutter", "Dart"],
     href: null,
     detailHref: "/revansklubben",

@@ -6,7 +6,6 @@ import { cn } from "@/lib/utils";
 
 import {
   about,
-  aiPoints,
   contact,
   hero,
   jobTitles,
@@ -269,48 +268,13 @@ export function Skills() {
   );
 }
 
-export function AiHighlight() {
-  const copy = sectionCopy.ai;
-  return (
-    <section aria-labelledby="ai-otsikko" className={cn(container, "py-16 sm:py-24")}>
-      <Reveal className="relative overflow-hidden rounded-[2rem] bg-sage p-8 text-secondary-foreground sm:p-14">
-        <SectionNumber n="04" className="-right-2 -top-2 text-background/20 sm:right-6" />
-        <div className="relative">
-          <p className="label-caps text-foreground">{copy.label}</p>
-          <h2
-            id="ai-otsikko"
-            className="mt-4 max-w-3xl text-4xl font-bold leading-[1.04] text-background sm:text-5xl lg:text-6xl"
-          >
-            <Em text={copy.title} />
-          </h2>
-          <p className="mt-6 max-w-xl text-lg">{copy.intro}</p>
-          <ul className="mt-12 grid gap-5 sm:grid-cols-2">
-            {aiPoints.map((point, i) => (
-              <Reveal
-                as="li"
-                key={point.title}
-                delay={i * 0.1}
-                className="rounded-2xl bg-background/85 p-7"
-              >
-                <span aria-hidden="true" className="block h-1 w-10 rounded-full bg-peach" />
-                <h3 className="mt-4 text-xl font-semibold">{point.title}</h3>
-                <p className="mt-2 leading-relaxed text-foreground/85">{point.text}</p>
-              </Reveal>
-            ))}
-          </ul>
-        </div>
-      </Reveal>
-    </section>
-  );
-}
-
 export function Timeline() {
   const copy = sectionCopy.timeline;
   return (
     <div>
       <Wave className="-mb-px text-card" />
       <section id="polku" className="relative scroll-mt-16 overflow-hidden bg-card">
-        <SectionNumber n="05" className="-right-4 top-0 sm:right-6" />
+        <SectionNumber n="04" className="-right-4 top-0 sm:right-6" />
         <div
           className={cn(
             container,
@@ -433,7 +397,7 @@ export function Contact() {
     <div>
       <Wave className="-mb-px text-card" />
       <section id="yhteys" className="relative scroll-mt-16 overflow-hidden bg-card">
-        <SectionNumber n="06" className="-right-4 top-0 sm:right-6" />
+        <SectionNumber n="05" className="-right-4 top-0 sm:right-6" />
         <div className={cn(container, "relative py-16 sm:py-24")}>
           <Reveal>
             <p className="label-caps">{copy.label}</p>

@@ -3,7 +3,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import { CursorGlow } from "@/components/portfolio/motion";
 import {
   About,
-  AiHighlight,
   Contact,
   Hero,
   Projects,
@@ -49,7 +48,6 @@ function Index() {
         <About />
         <Projects />
         <Skills />
-        <AiHighlight />
         <Timeline />
         <Contact />
       </main>
