@@ -191,7 +191,7 @@ export const projects = [
     text: "Selkeät verkkosivut siivousyritykselle. Asiakas löytää palvelut ja yhteystiedot helposti.",
     tags: ["Web-suunnittelu", "HTML & CSS"],
     href: "https://wowsiivous.fi",
-    detailHref: null,
+    detailHref: "/wowsiivous",
   },
 ] as const;
 
@@ -494,5 +494,85 @@ export const portfolioPage = {
     { value: "1", label: "selkeä viesti" },
     { value: "2", label: "teknologiasukupolvea (HTML→React)" },
     { value: "∞", label: "iterointikierrosta" },
+  ],
+} as const;
+
+// Project detail page: /wowsiivous
+export const wowSiivous = {
+  meta: {
+    title: "WOW! Siivous — Maarit Hurskainen",
+    description:
+      "Verkkosivut joensuulaiselle siivousyritykselle — nimi, brändi ja sivusto alusta loppuun.",
+  },
+  back: "← Takaisin",
+  hero: {
+    label: "Projekti",
+    title: "WOW! Siivous",
+    subtitle:
+      "Verkkosivut joensuulaiselle siivousyritykselle — nimi, brändi ja sivusto alusta loppuun.",
+    site: { label: "Avaa sivusto", href: "https://wowsiivous.fi" },
+    techLabel: "Teknologiat",
+    tech: ["HTML", "CSS", "GitHub Pages", "Web3Forms", "Google Search Console"],
+  },
+  intro:
+    "Keksin yritykselle nimen, suunnittelin logon ja brändivärit ja tein verkkosivut joensuulaiselle siivousyrittäjälle. Jatkokehityksessä lisäsin yhteydenottolomakkeen, kolme palvelusivua ja avasin sivuston hakukonenäkyvyyden Google Search Consolessa.",
+  progress: {
+    label: "Aikajana",
+    title: "Projektin *kulku*",
+    steps: [
+      {
+        title: "Ennen tätä projektia",
+        text: "Keksin yritykselle nimen WOW! Siivous, suunnittelin logon ja brändivärit ja tein ensimmäisen version verkkosivuista. Sivusto julkaistiin GitHubissa.",
+      },
+      {
+        title: "Lähtötilanne ja priorisointi",
+        text: "Kävin sivun läpi ja ryhmittelin kehityskohteet: luottamus, varauspolku, hakukonenäkyvyys, käytettävyys.",
+      },
+      {
+        title: "Lomake ja tietoturva",
+        text: "Rakensin yhteydenottolomakkeen Web3Forms-palvelun varaan. Ratkaisu toimii ilman omaa palvelinta ja sisältää roskapostisuojan.",
+      },
+      {
+        title: "Hakukonenäkyvyys",
+        text: "Sivua ei ollut indeksoitu. Vahvistin sivuston omistajuuden Google Search Consolessa ja lähetin indeksointipyynnön.",
+      },
+      {
+        title: "Myyvempi etusivu",
+        text: "Kirjoitin uuden hero-tekstin, lisäsin toimintakehotteen jokaisen osion perään ja rakensin UKK-osion.",
+      },
+      {
+        title: "Kolme palvelusivua",
+        text: "Rakensin erilliset sivut kotisiivoukselle, yrityssiivoukselle ja ikkunanpesulle. Jokainen tukee paikallista hakukonenäkyvyyttä.",
+      },
+    ],
+  },
+  ownWork: {
+    label: "Oma osuus",
+    title: "Mitä tein *itse*",
+    items: [
+      {
+        title: "Brändi",
+        text: "Keksin yrityksen nimen, suunnittelin logon ja valitsin brändivärit. Tein koko visuaalisen ilmeen ennen kuin ensimmäinen rivi koodia oli kirjoitettu.",
+      },
+      {
+        title: "Rajaukset ja päätökset",
+        text: "Päätin, että lomake tehdään tietoturvallisesti ulkoisen palvelun kautta ja sivusto pysyy GitHubissa. Korjasin myös palvelualueen sanamuodon, hinnoittelun ja muut sisältövirheet.",
+      },
+      {
+        title: "Hakukonenäkyvyys",
+        text: "Vein vahvistustiedoston GitHubiin ja vahvistin sivuston omistajuuden Google Search Consolessa itse.",
+      },
+      {
+        title: "Asiakasyhteistyö",
+        text: "Toin ulkopuolista palautetta etusivusta ja ohjasin kehitystä asiakkaan tarpeiden mukaan. Sisältöluonnokset tarkistetaan asiakkaan kanssa ennen julkaisua.",
+      },
+    ],
+  },
+  statsLabel: "Luvut",
+  stats: [
+    { value: "1", label: "brändi alusta asti" },
+    { value: "3", label: "uutta palvelusivua" },
+    { value: "1", label: "lomake ilman palvelinta" },
+    { value: "0", label: "aiempaa indeksointia → Google Search Console" },
   ],
 } as const;

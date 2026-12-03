@@ -33,4 +33,10 @@ describe("App routing", () => {
 
     expect(router.matchRoutes("/portfolio").at(-1)?.routeId).toBe("/portfolio");
   });
+
+  it("matches the WOW! Siivous project page", () => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+
+    expect(router.matchRoutes("/wowsiivous").at(-1)?.routeId).toBe("/wowsiivous");
+  });
 });
