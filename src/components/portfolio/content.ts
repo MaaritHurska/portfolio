@@ -462,7 +462,7 @@ export const portfolioPage = {
       },
       {
         title: "Tänään",
-        text: "Portfolio julki. Kolme projektisivua, yksi selkeä viesti.",
+        text: "Portfolio julki. Neljä projektisivua, yksi selkeä viesti.",
       },
     ],
   },
@@ -490,7 +490,7 @@ export const portfolioPage = {
   },
   statsLabel: "Luvut",
   stats: [
-    { value: "3", label: "projektisivua" },
+    { value: "4", label: "projektisivua" },
     { value: "1", label: "selkeä viesti" },
     { value: "2", label: "teknologiasukupolvea (HTML→React)" },
     { value: "∞", label: "iterointikierrosta" },
