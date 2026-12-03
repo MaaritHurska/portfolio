@@ -166,7 +166,7 @@ export const projects = [
   {
     title: "Revansklubben",
     kind: "Flutter-sovellus · Firebase",
-    text: "Mobiilisovellus tietovisaklubille. iOS, Android ja selain. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Viety App Store -reviewiin asti.",
+    text: "Mobiilisovellus tietovisaklubille. iOS ja selain. Kutsukoodijärjestelmä, reaaliaikainen data, automaattisesti testatut tietoturvasäännöt. Viety App Store -reviewiin asti.",
     tags: ["Flutter", "Dart"],
     href: null,
     detailHref: "/revansklubben",
@@ -334,7 +334,8 @@ export const kindgarden = {
 } as const;
 
 // Project detail page: /revansklubben
-// Keep the facts straight: the app is not in the App Store, and the Android version is unfinished.
+// Keep the facts straight: the app is not in the App Store, and there is no Android version
+// (the web app was chosen instead).
 export const revansklubben = {
   meta: {
     title: "Revansklubben — Maarit Hurskainen",
@@ -417,7 +418,6 @@ export const revansklubben = {
     { value: "3", label: "App Store -hylkäystä" },
     { value: "5", label: "Firestore-korjausta" },
     { value: "7/7", label: "automaattitestiä" },
-    { value: "3 alustaa", label: "iOS · Android* · web" },
+    { value: "2 alustaa", label: "iOS · web" },
   ],
-  statsNote: "* Android-versio kesken",
 } as const;

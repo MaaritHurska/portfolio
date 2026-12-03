@@ -62,11 +62,7 @@ function RevansklubbenPage() {
           items={ownWork.items}
           columns={2}
         />
-        <DetailStats
-          label={revansklubben.statsLabel}
-          stats={revansklubben.stats}
-          note={revansklubben.statsNote}
-        />
+        <DetailStats label={revansklubben.statsLabel} stats={revansklubben.stats} />
       </main>
       <DetailFooter cta={hero.webApp} back={back} />
     </DetailPage>
