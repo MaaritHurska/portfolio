@@ -33,7 +33,8 @@ export function DetailPage({ back, children }: { back: string; children: ReactNo
 
 export function BackLink({ label, className }: { label: string; className?: string }) {
   return (
-    <Link to="/" className={cn("link-underline text-sm font-medium", className)}>
+    // Back to the projects section, where every project page is opened from.
+    <Link to="/" hash="projektit" className={cn("link-underline text-sm font-medium", className)}>
       {label}
     </Link>
   );
