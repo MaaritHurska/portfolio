@@ -548,26 +548,27 @@ export const aiAgentti = {
   meta: {
     title: "AI-asiakaspalveluagentti — Maarit Hurskainen",
     description:
-      "RAG-pohjainen agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta.",
+      "RAG-pohjainen demo: agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta.",
   },
   back: "← Takaisin",
   hero: {
     label: "Projekti",
     // Soft hyphens (\u00AD) let the long word break on narrow screens instead of overflowing.
     title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
-    subtitle: "RAG-pohjainen agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta.",
+    subtitle:
+      "RAG-pohjainen demo: agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta.",
     techLabel: "Teknologiat",
     tech: ["Python", "FastAPI", "LangChain", "ChromaDB", "OpenAI"],
   },
   intro:
-    "Uudistin AI-asiakaspalveluagentin arkkitehtuurin itsenäisesti. Opin tekemällä: tutkin vaihtoehdot, tein päätökset ja ratkaisin ongelmat itse.",
+    "Rakensin AI-asiakaspalveluagentin demoversion itsenäisesti. Yrityksellä ei ollut aiempaa ratkaisua — tutkin vaihtoehdot, tein päätökset ja ratkaisin ongelmat itse.",
   work: {
     label: "Työvaiheet",
     title: "Mitä *tein*",
     steps: [
       {
         title: "Arkkitehtuuri",
-        text: "Uudistin alkuperäistä embedding- ja hakuratkaisua. Rakensin dokumenttien indeksointiprosessin Chroma-vektoritietokantaan.",
+        text: "Rakensin embedding- ja hakuratkaisun alusta. Dokumenttien indeksointiprosessi Chroma-vektoritietokantaan.",
       },
       {
         title: "API-rajapinnat",
@@ -607,7 +608,7 @@ export const aiAgentti = {
   },
   statsLabel: "Luvut",
   stats: [
-    { value: "1", label: "RAG-arkkitehtuuri uudistettu" },
+    { value: "1", label: "RAG-demo rakennettu alusta" },
     { value: "3", label: "keskeistä teknologiaa (LangChain, Chroma, FastAPI)" },
     { value: "∞", label: "yhteensopivuusongelmaa ratkottu" },
   ],
