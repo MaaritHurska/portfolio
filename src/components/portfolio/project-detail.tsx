@@ -104,18 +104,20 @@ export function DetailHero({
         <p className="enter-fade mt-6 max-w-2xl font-serif text-xl italic leading-relaxed text-foreground/85 [--enter-delay:0.35s] sm:text-2xl">
           {subtitle}
         </p>
-        <div className="enter-fade mt-9 flex flex-wrap gap-4 [--enter-delay:0.5s]">
-          {primary ? (
-            <PillLink href={primary.href} tone="peach" external>
-              {primary.label} <ArrowUpRight className="size-4" aria-hidden="true" />
-            </PillLink>
-          ) : null}
-          {secondary ? (
-            <PillLink href={secondary.href} tone="ghost-teal" external>
-              {secondary.label} <ArrowUpRight className="size-4" aria-hidden="true" />
-            </PillLink>
-          ) : null}
-        </div>
+        {primary || secondary ? (
+          <div className="enter-fade mt-9 flex flex-wrap gap-4 [--enter-delay:0.5s]">
+            {primary ? (
+              <PillLink href={primary.href} tone="peach" external>
+                {primary.label} <ArrowUpRight className="size-4" aria-hidden="true" />
+              </PillLink>
+            ) : null}
+            {secondary ? (
+              <PillLink href={secondary.href} tone="ghost-teal" external>
+                {secondary.label} <ArrowUpRight className="size-4" aria-hidden="true" />
+              </PillLink>
+            ) : null}
+          </div>
+        ) : null}
         {children ? <div className="enter-fade mt-8 [--enter-delay:0.6s]">{children}</div> : null}
       </div>
     </section>
@@ -156,9 +158,10 @@ export function DetailIntro({
 }: {
   n: string;
   intro: string;
-  label: string;
-  title: string;
-  text: string;
+  /** Optional titled block beside the intro; without it the intro stands alone. */
+  label?: string;
+  title?: string;
+  text?: string;
 }) {
   return (
     <section className="relative overflow-hidden">
@@ -169,18 +172,21 @@ export function DetailIntro({
         <Reveal>
           <p className="border-l-2 border-sage pl-5 text-xl leading-relaxed">{intro}</p>
         </Reveal>
-        <Reveal delay={0.1}>
-          <p className="label-caps">{label}</p>
-          <h2 className="mt-4 text-4xl font-bold leading-[1.02] sm:text-5xl">{title}</h2>
-          <p className="mt-6 text-lg leading-relaxed">{text}</p>
-        </Reveal>
+        {title ? (
+          <Reveal delay={0.1}>
+            {label ? <p className="label-caps">{label}</p> : null}
+            <h2 className="mt-4 text-4xl font-bold leading-[1.02] sm:text-5xl">{title}</h2>
+            {text ? <p className="mt-6 text-lg leading-relaxed">{text}</p> : null}
+          </Reveal>
+        ) : null}
       </div>
     </section>
   );
 }
 
 export type TimelineStep = {
-  date: string;
+  /** Small caps label above the title; optional for steps without a date. */
+  date?: string;
   title: string;
   text: string;
   /** Marks a setback (e.g. a rejection) with a muted red dot and this badge text. */
@@ -218,7 +224,7 @@ export function DetailTimeline({
           </Reveal>
           <ol className="relative border-l-2 border-sage/50 pl-8">
             {steps.map((step, i) => (
-              <Reveal as="li" key={step.date} className="relative pb-7 last:pb-0">
+              <Reveal as="li" key={step.title} className="relative pb-7 last:pb-0">
                 <span
                   aria-hidden="true"
                   className={cn(
@@ -227,15 +233,17 @@ export function DetailTimeline({
                   )}
                 />
                 <div className="card-soft card-lift bg-background p-7">
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
-                    <p className="label-caps">{step.date}</p>
-                    {step.badge ? (
-                      <span className="rounded-full bg-destructive/10 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-[0.14em] text-destructive">
-                        {step.badge}
-                      </span>
-                    ) : null}
-                  </div>
-                  <h3 className="mt-2 text-2xl font-semibold">{step.title}</h3>
+                  {step.date || step.badge ? (
+                    <div className="mb-2 flex flex-wrap items-center gap-x-3 gap-y-2">
+                      {step.date ? <p className="label-caps">{step.date}</p> : null}
+                      {step.badge ? (
+                        <span className="rounded-full bg-destructive/10 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-[0.14em] text-destructive">
+                          {step.badge}
+                        </span>
+                      ) : null}
+                    </div>
+                  ) : null}
+                  <h3 className="text-2xl font-semibold">{step.title}</h3>
                   <p className="mt-3 leading-relaxed">{step.text}</p>
                 </div>
               </Reveal>
@@ -319,7 +327,8 @@ export function DetailStats({
   );
 }
 
-export function DetailFooter({ cta, back }: { cta: ExternalLink; back: string }) {
+/** Closing band: an optional external call to action and the back link. */
+export function DetailFooter({ cta, back }: { cta?: ExternalLink; back: string }) {
   return (
     <div>
       <Wave className="-mb-px text-card" />
@@ -330,9 +339,11 @@ export function DetailFooter({ cta, back }: { cta: ExternalLink; back: string })
             "relative flex flex-wrap items-center gap-x-8 gap-y-6 py-16 sm:py-20",
           )}
         >
-          <PillLink href={cta.href} tone="peach" external>
-            {cta.label} <ArrowUpRight className="size-4" aria-hidden="true" />
-          </PillLink>
+          {cta ? (
+            <PillLink href={cta.href} tone="peach" external>
+              {cta.label} <ArrowUpRight className="size-4" aria-hidden="true" />
+            </PillLink>
+          ) : null}
           <BackLink label={back} className="text-base" />
         </div>
         <footer

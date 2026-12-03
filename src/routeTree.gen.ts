@@ -11,6 +11,7 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as KindgardenRouteImport } from './routes/kindgarden'
+import { Route as PortfolioRouteImport } from './routes/portfolio'
 import { Route as RevansklubbenRouteImport } from './routes/revansklubben'
 
 const IndexRoute = IndexRouteImport.update({
@@ -23,6 +24,11 @@ const KindgardenRoute = KindgardenRouteImport.update({
   path: '/kindgarden',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PortfolioRoute = PortfolioRouteImport.update({
+  id: '/portfolio',
+  path: '/portfolio',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const RevansklubbenRoute = RevansklubbenRouteImport.update({
   id: '/revansklubben',
   path: '/revansklubben',
@@ -32,30 +38,34 @@ const RevansklubbenRoute = RevansklubbenRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/kindgarden': typeof KindgardenRoute
+  '/portfolio': typeof PortfolioRoute
   '/revansklubben': typeof RevansklubbenRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/kindgarden': typeof KindgardenRoute
+  '/portfolio': typeof PortfolioRoute
   '/revansklubben': typeof RevansklubbenRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/kindgarden': typeof KindgardenRoute
+  '/portfolio': typeof PortfolioRoute
   '/revansklubben': typeof RevansklubbenRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/kindgarden' | '/revansklubben'
+  fullPaths: '/' | '/kindgarden' | '/portfolio' | '/revansklubben'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/kindgarden' | '/revansklubben'
-  id: '__root__' | '/' | '/kindgarden' | '/revansklubben'
+  to: '/' | '/kindgarden' | '/portfolio' | '/revansklubben'
+  id: '__root__' | '/' | '/kindgarden' | '/portfolio' | '/revansklubben'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   KindgardenRoute: typeof KindgardenRoute
+  PortfolioRoute: typeof PortfolioRoute
   RevansklubbenRoute: typeof RevansklubbenRoute
 }
 
@@ -75,6 +85,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof KindgardenRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/portfolio': {
+      id: '/portfolio'
+      path: '/portfolio'
+      fullPath: '/portfolio'
+      preLoaderRoute: typeof PortfolioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/revansklubben': {
       id: '/revansklubben'
       path: '/revansklubben'
@@ -88,6 +105,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   KindgardenRoute: KindgardenRoute,
+  PortfolioRoute: PortfolioRoute,
   RevansklubbenRoute: RevansklubbenRoute,
 }
 export const routeTree = rootRouteImport

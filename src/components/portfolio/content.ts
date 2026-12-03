@@ -161,7 +161,7 @@ export const projects = [
     text: "Lämmin, käsintehdyn tuntuinen portfolio, joka näyttää minulta eikä mallipohjalta.",
     tags: ["React", "TypeScript", "Tailwind"],
     href: null,
-    detailHref: null,
+    detailHref: "/portfolio",
   },
   {
     title: "Revansklubben",
@@ -419,5 +419,82 @@ export const revansklubben = {
     { value: "5", label: "Firestore-korjausta" },
     { value: "7/7", label: "automaattitestiä" },
     { value: "2 alustaa", label: "iOS · web" },
+  ],
+} as const;
+
+// Project detail page: /portfolio (the site itself is the demo, so no external links)
+export const portfolioPage = {
+  meta: {
+    title: "Portfolio — Maarit Hurskainen",
+    description: "Henkilökohtainen portfolio — rakennettu AI-avusteisesti alusta loppuun.",
+  },
+  back: "← Takaisin",
+  hero: {
+    label: "Projekti",
+    title: "Portfolio",
+    subtitle: "Henkilökohtainen portfolio — rakennettu AI-avusteisesti alusta loppuun.",
+    techLabel: "Teknologiat",
+    tech: ["React", "Vite", "TypeScript", "Lovable", "Claude", "GitHub Pages"],
+  },
+  intro:
+    "Portfolio rakennettiin iteratiivisesti: sisältö, suunta ja teknologia muuttuivat matkan varrella. Tärkein päätös ei ollut tekninen — se oli valita yksi selkeä ammatillinen viesti kahden kilpailevan profiilin sijaan.",
+  progress: {
+    label: "Aikajana",
+    title: "Projektin *kulku*",
+    steps: [
+      {
+        title: "Lähtötilanne",
+        text: "Staattinen HTML/CSS/JS-sivu GitHub Pagesissa. Dark-teema, CSS-muuttujat. Toimiva pohja, mutta epäselvä viesti.",
+      },
+      {
+        title: "Sisällön päivitys",
+        text: "OAMK-hyväksyntä ja Kindgarden World lisätty. Samalla tunnistettiin ongelma: sivu näytti kahta eri ammattilaisprofiilia yhtä aikaa.",
+      },
+      {
+        title: "Strateginen valinta",
+        text: "Kysymys: mikä minä oikein olen rekrytoijan mielestä? Vastaus: AI-automaatio pääviestiksi. Kaikki tekstit kirjoitettiin uudelleen tämän päätöksen ympärille.",
+      },
+      {
+        title: "Redesign",
+        text: "Lovable-työkalulla sivu muutettiin React-projektiksi. Editorial-tyyli: rohkea typografia, animaatiot, dynaamisempi ilme.",
+      },
+      {
+        title: "Projektisivut",
+        text: "Claude Code -prompteilla luotiin erilliset sivut Kindgarden Worldille ja Revansklubbenille. TanStack Router -reititys.",
+      },
+      {
+        title: "Tänään",
+        text: "Portfolio julki. Kolme projektisivua, yksi selkeä viesti.",
+      },
+    ],
+  },
+  ownWork: {
+    label: "Oma osuus",
+    title: "Mitä tein *itse*",
+    items: [
+      {
+        title: "Sisältöstrategia",
+        text: "Päätin mitä jätetään pois. Luova puoli, help desk, epäselvät roolit — kaikki pois. Yksi viesti: AI-automaatio ja liiketoimintahyöty.",
+      },
+      {
+        title: "Tekstit",
+        text: "Kirjoitin About-tekstin useaan kertaan. Tavoite: alanvaihtajan tarina ilman AI-kliseitä. Ei kaksoispisteitä, ei pitkiä ajatusviivoja.",
+      },
+      {
+        title: "Teknologiavalinnat",
+        text: "Valitsin Lovablen redesigniin, TanStack Routerin projektisivuihin ja Claude Coden komponenttien rakentamiseen.",
+      },
+      {
+        title: "Iterointi",
+        text: "Jokainen sivu käytiin läpi useaan kertaan. Tekniset valinnat, tekstit ja visuaalinen ilme tarkistettiin erikseen.",
+      },
+    ],
+  },
+  statsLabel: "Luvut",
+  stats: [
+    { value: "3", label: "projektisivua" },
+    { value: "1", label: "selkeä viesti" },
+    { value: "2", label: "teknologiasukupolvea (HTML→React)" },
+    { value: "∞", label: "iterointikierrosta" },
   ],
 } as const;
