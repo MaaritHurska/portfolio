@@ -424,11 +424,11 @@ export const portfolioPage = {
       },
       {
         title: "Projektisivut",
-        text: "Claude Code -prompteilla luotiin erilliset sivut Kindgarden Worldille ja Revansklubbenille. TanStack Router -reititys.",
+        text: "Claude Code -prompteilla luotiin erilliset sivut Kindgarden Worldille, Revansklubbenille, AI-asiakaspalveluagentille ja WOW! Siivoukselle. TanStack Router -reititys.",
       },
       {
         title: "Tänään",
-        text: "Portfolio julki. Neljä projektisivua, yksi selkeä viesti.",
+        text: "Portfolio julki. Viisi projektisivua, yksi selkeä viesti.",
       },
     ],
   },
@@ -456,7 +456,7 @@ export const portfolioPage = {
   },
   statsLabel: "Luvut",
   stats: [
-    { value: "4", label: "projektisivua" },
+    { value: "5", label: "projektisivua" },
     { value: "1", label: "selkeä viesti" },
     { value: "2", label: "teknologiasukupolvea (HTML→React)" },
     { value: "∞", label: "iterointikierrosta" },
