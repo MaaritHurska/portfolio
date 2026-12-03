@@ -122,7 +122,7 @@ export const projects = [
   {
     title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
     kind: "Tekoälyprojekti · Python · OpenAI",
-    text: "RAG-pohjainen agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta. Itsenäisesti toteutettu arkkitehtuuriuudistus.",
+    text: "RAG-pohjainen demo: agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta. Rakennettu itsenäisesti alusta.",
     tags: ["Python", "FastAPI", "LangChain", "OpenAI API", "RAG"],
     href: null,
     detailHref: "/ai-agentti",
