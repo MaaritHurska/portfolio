@@ -120,10 +120,10 @@ export const timeline = [
 
 export const projects = [
   {
-    title: "AI-chatbot",
+    title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
     kind: "Tekoälyprojekti · Python · OpenAI",
-    text: "RAG-pohjainen botti, joka hakee vastauksia dokumenteista. Projekti opetti, miten aineiston rakenne vaikuttaa vastausten tarkkuuteen ja miksi pelkkä API-kutsu ei riitä.",
-    tags: ["Python", "OpenAI API", "RAG"],
+    text: "RAG-pohjainen agentti, joka vastaa kysymyksiin yrityksen omasta dokumentaatiosta. Itsenäisesti toteutettu arkkitehtuuriuudistus.",
+    tags: ["Python", "FastAPI", "LangChain", "OpenAI API", "RAG"],
     href: null,
     detailHref: "/ai-agentti",
   },
