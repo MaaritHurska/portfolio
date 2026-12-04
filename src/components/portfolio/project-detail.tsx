@@ -333,6 +333,28 @@ export function DetailStats({
   );
 }
 
+/** Closing thoughts: heading on the left, paragraphs on the right. */
+export function DetailReflection({
+  title,
+  paragraphs,
+}: {
+  title: string;
+  paragraphs: readonly string[];
+}) {
+  return (
+    <section className={cn(container, "grid gap-8 pb-16 sm:pb-24 lg:grid-cols-2 lg:gap-16")}>
+      <Reveal>
+        <h2 className="text-4xl font-bold leading-[1.02] sm:text-5xl">{title}</h2>
+      </Reveal>
+      <Reveal delay={0.1} className="space-y-5 text-lg leading-relaxed">
+        {paragraphs.map((paragraph) => (
+          <p key={paragraph}>{paragraph}</p>
+        ))}
+      </Reveal>
+    </section>
+  );
+}
+
 /** Closing band: an optional external call to action and the back link. */
 export function DetailFooter({ cta, back }: { cta?: ExternalLink; back: string }) {
   return (

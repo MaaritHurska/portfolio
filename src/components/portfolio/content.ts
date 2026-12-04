@@ -64,9 +64,9 @@ export const sectionCopy = {
     label: "Yhteys",
     title: "Rakennetaanko jotain hyödyllistä?",
     paragraphs: [
-      "Etsin mahdollisuutta päästä kehittämään AI-automaatiota ja ratkaisemaan käytännön liiketoiminnan ongelmia.",
-      "Minua kiinnostavat erityisesti AI:n hyödyntäminen, automaatio ja prosessien kehittäminen. Myös testaus ja ohjelmistokehitys ovat lähellä sydäntäni.",
-      "Olen avoin uusille mahdollisuuksille Joensuussa ja etänä. Jutellaan!",
+      "Olen luova ongelmanratkaisija. Innostun uusista ideoista, haastavista kysymyksistä ja siitä, kun löydän tavan tehdä asioita paremmin.",
+      "Haluan päästä kehittämään ratkaisuja, joista on oikeaa hyötyä ihmisille ja yrityksille. Minua kiinnostavat erityisesti tekoälyn hyödyntäminen, automaatio ja prosessien kehittäminen. Myös ohjelmistokehitys ja testaus tarjoavat kiinnostavia mahdollisuuksia ongelmien selvittämiseen ja toimivien ratkaisujen rakentamiseen.",
+      "Etsin uusia mahdollisuuksia Joensuusta tai etänä. Olisiko meillä jotain kiinnostavaa ratkaistavana yhdessä?",
     ],
     emailButton: "Sähköposti",
     location: "Joensuu",
@@ -188,7 +188,7 @@ export const projects = [
   {
     title: "Tämä sivusto",
     kind: "Portfolio",
-    text: "Miten rakennetaan portfolio, joka kertoo yhdellä silmäyksellä, kuka olet ja mihin haluat kehittyä? Uudistin sivuston rakenteen, sisällön ja visuaalisen ilmeen tekoälyn avulla. Suunta ja päätökset olivat omiani.",
+    text: "Miten kertoa omasta osaamisesta tavalla, joka tuntuu aidosti omalta? Lähdin tarkastelemaan projektejani ja ammatillista taustaani uudesta näkökulmasta. Uudistin portfolion sisällön, rakenteen ja visuaalisen ilmeen niin, että kokonaisuus kuvastaa paremmin sitä, kuka olen tekijänä ja mihin haluan kehittyä.",
     tags: ["React", "TypeScript", "Tailwind"],
     href: null,
     detailHref: "/portfolio",
@@ -430,39 +430,39 @@ export const portfolioPage = {
   hero: {
     label: "Projekti",
     title: "Portfolio",
-    subtitle: "Henkilökohtainen portfolio — rakennettu AI-avusteisesti alusta loppuun.",
+    subtitle: "Oman ammatillisen suunnan kirkastaminen ja tekemisen näkyväksi tekeminen.",
     techLabel: "Teknologiat",
     tech: ["React", "Vite", "TypeScript", "Lovable", "Claude", "GitHub Pages"],
   },
   intro:
-    "Portfolio rakennettiin iteratiivisesti. Teknologia vaihtui HTML:stä Reactiin, mutta tärkein muutos oli sisällöllinen: kahden epäselvän profiilin sijaan yksi selkeä suunta. Tekstit kirjoitettiin niin, että ne kertovat rehellisesti mistä tulen ja mihin haluan kehittyä.",
+    "Uudistin portfolioni rakenteen, sisällön ja visuaalisen ilmeen. Tavoitteena oli löytää omaa osaamistani yhdistävä punainen lanka ja rakentaa kokonaisuus, joka kertoo paitsi mitä olen tehnyt, myös miten ajattelen ja lähestyn ongelmia.",
   progress: {
     label: "Aikajana",
     title: "Projektin *kulku*",
     steps: [
       {
         title: "Lähtötilanne",
-        text: "Staattinen HTML/CSS/JS-sivu GitHub Pagesissa. Dark-teema, CSS-muuttujat. Toimiva pohja, mutta epäselvä viesti.",
+        text: "Portfolio esitteli projektejani ja teknistä osaamistani, mutta ei vielä kertonut selkeästi, millainen olen tekijänä tai mikä yhdistää tekemisiäni.",
       },
       {
-        title: "Sisällön päivitys",
-        text: "OAMK-hyväksyntä ja Kindgarden World lisätty. Samalla tunnistettiin ongelma: sivu näytti kahta eri ammattilaisprofiilia yhtä aikaa.",
+        title: "Oman suunnan etsiminen",
+        text: "Pysähdyin tarkastelemaan projektejani ja niiden kautta syntynyttä osaamistani. Huomasin, että yksittäisiä teknologioita yhdistävä tekijä oli kykyni hahmottaa kokonaisuuksia, tunnistaa ongelmia ja viedä ideoita käytäntöön.",
       },
       {
-        title: "Strateginen valinta",
-        text: "Kysymys: mikä minä oikein olen rekrytoijan mielestä? Vastaus: AI-automaatio pääviestiksi. Kaikki tekstit kirjoitettiin uudelleen tämän päätöksen ympärille.",
+        title: "Sisällöllinen uudistaminen",
+        text: "Etsin tavan kertoa ammatillisesta taustastani, kiinnostuksenkohteistani ja työskentelytavastani niin, että kokonaisuus tuntuu aidosti omalta. Halusin tuoda esiin myös aiemman työkokemukseni merkityksen.",
       },
       {
-        title: "Redesign",
-        text: "Lovable-työkalulla sivu muutettiin React-projektiksi. Editorial-tyyli: rohkea typografia, animaatiot, dynaamisempi ilme.",
+        title: "Visuaalinen uudistaminen",
+        text: "Halusin sivustolle persoonallisemman ja elävämmän ilmeen. Uudistin rakenteen ja visuaalisen toteutuksen React-pohjaiseksi kokonaisuudeksi.",
       },
       {
-        title: "Projektisivut",
-        text: "Claude Code -prompteilla luotiin erilliset sivut Kindgarden Worldille, Revansklubbenille, AI-asiakaspalveluagentille ja WOW! Siivoukselle. TanStack Router -reititys.",
+        title: "Projektien avaaminen",
+        text: "Rakensin projekteille omat sivunsa. Halusin näyttää valmiiden lopputulosten lisäksi niiden taustalla olevat ideat, valinnat, ongelmat ja oppimiskokemukset.",
       },
       {
-        title: "Tänään",
-        text: "Portfolio julki. Viisi projektisivua, yksi selkeä viesti.",
+        title: "Iterointi",
+        text: "Kehitin kokonaisuutta vaiheittain. Arvioin sisältöä, käytettävyyttä, teknistä toteutusta ja visuaalista ilmettä erikseen ja uudelleen yhdessä.",
       },
     ],
   },
@@ -471,30 +471,37 @@ export const portfolioPage = {
     title: "Mitä tein *itse*",
     items: [
       {
-        title: "Sisältöstrategia",
-        text: "Karsin pois kaiken, mikä hajotti viestiä. Valitsin yhden suunnan: AI-automaatio ja se, miten teknologia ratkaisee käytännön ongelmia. En lisännyt osaamista, jota minulla ei ole.",
+        title: "Kokonaisuuden hahmottaminen",
+        text: "Tarkastelin projektejani ja kokemustani kokonaisuutena. Etsin niiden välisiä yhteyksiä ja tunnistin, millainen tapa ajatella ja työskennellä niitä yhdistää.",
       },
       {
-        title: "Tekstit",
-        text: "Kirjoitin About-tekstin useaan kertaan, kunnes se kuulosti minulta. Lähtökohtana oli rehellinen tarina: mistä tulen, miten kiinnostus syntyi ja mihin haluan kehittyä.",
+        title: "Oman äänen löytäminen",
+        text: "Työstin tekstejä useaan kertaan. Halusin kertoa alanvaihdostani ja osaamisestani rehellisesti ja tuoda esiin persoonallisuuteni sekä sen, mikä minua motivoi.",
       },
       {
-        title: "Teknologiavalinnat",
-        text: "Valitsin Lovablen redesigniin, TanStack Routerin projektisivuihin ja Claude Coden komponenttien rakentamiseen.",
+        title: "Suunnittelu ja toteutus",
+        text: "Tein päätökset sivuston rakenteesta, sisällöstä ja visuaalisesta suunnasta. Hyödynsin Lovablea ja Claude Codea toteutuksen apuna ja valitsin tekniset ratkaisut projektin tarpeiden mukaan.",
       },
       {
-        title: "Iterointi",
-        text: "Jokainen sivu käytiin läpi useaan kertaan. Tekniset valinnat, tekstit ja visuaalinen ilme tarkistettiin erikseen.",
+        title: "Kriittinen arviointi",
+        text: "En tyytynyt ensimmäiseen versioon. Tarkastelin sivustoa eri näkökulmista, tunnistin puutteita ja kehitin kokonaisuutta, kunnes se vastasi paremmin tavoitettani.",
       },
     ],
   },
   statsLabel: "Luvut",
   stats: [
+    { value: "6", label: "vaihetta" },
     { value: "5", label: "projektisivua" },
+    { value: "React", label: "teknologiana" },
     { value: "1", label: "selkeä viesti" },
-    { value: "2", label: "teknologiasukupolvea (HTML→React)" },
-    { value: "∞", label: "iterointikierrosta" },
   ],
+  reflection: {
+    title: "Enemmän kuin verkkosivun uudistus",
+    paragraphs: [
+      "Tämä projekti opetti minulle, että hyvä lopputulos alkaa oikeiden kysymysten esittämisestä. Ensin pitää ymmärtää, mitä halutaan viestiä ja kenelle. Vasta sen jälkeen kannattaa päättää, miten se toteutetaan.",
+      "Opin myös, kuinka tärkeää on tarkastella omaa työtä kriittisesti, kokeilla vaihtoehtoja ja uskaltaa muuttaa suuntaa, kun kokonaisuus ei vielä tunnu oikealta.",
+    ],
+  },
 } as const;
 
 // Project detail page: /wowsiivous

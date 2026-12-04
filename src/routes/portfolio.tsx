@@ -7,6 +7,7 @@ import {
   DetailHero,
   DetailIntro,
   DetailPage,
+  DetailReflection,
   DetailStats,
   DetailTimeline,
   TagRow,
@@ -30,7 +31,7 @@ export const Route = createFileRoute("/portfolio")({
 
 // The site itself is the demo, so this page has no external links.
 function PortfolioPage() {
-  const { hero, progress, ownWork, back } = portfolioPage;
+  const { hero, progress, ownWork, reflection, back } = portfolioPage;
   return (
     <DetailPage back={back}>
       <main>
@@ -52,6 +53,7 @@ function PortfolioPage() {
           columns={2}
         />
         <DetailStats label={portfolioPage.statsLabel} stats={portfolioPage.stats} />
+        <DetailReflection title={reflection.title} paragraphs={reflection.paragraphs} />
       </main>
       <DetailFooter back={back} />
     </DetailPage>
