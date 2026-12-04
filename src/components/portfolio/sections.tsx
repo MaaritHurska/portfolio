@@ -438,8 +438,7 @@ export function Contact() {
         <div className={cn(container, "relative py-16 sm:py-24")}>
           <Reveal>
             <p className="label-caps">{copy.label}</p>
-            {/* Smaller than the old one-word title so the long question fits on phones. */}
-            <h2 className="mt-4 max-w-5xl text-[clamp(2.5rem,8vw,6rem)] font-black leading-[0.95]">
+            <h2 className="mt-4 text-[clamp(2.75rem,12vw,8rem)] font-black leading-[0.95]">
               {copy.title}
             </h2>
           </Reveal>

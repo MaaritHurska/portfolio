@@ -62,7 +62,7 @@ export const sectionCopy = {
   },
   contact: {
     label: "Yhteys",
-    title: "Rakennetaanko jotain hyödyllistä?",
+    title: "Jutellaanko?",
     paragraphs: [
       "Olen luova ongelmanratkaisija. Innostun uusista ideoista, haastavista kysymyksistä ja siitä, kun löydän tavan tehdä asioita paremmin.",
       "Haluan päästä kehittämään ratkaisuja, joista on oikeaa hyötyä ihmisille ja yrityksille. Minua kiinnostavat erityisesti tekoälyn hyödyntäminen, automaatio ja prosessien kehittäminen. Myös ohjelmistokehitys ja testaus tarjoavat kiinnostavia mahdollisuuksia ongelmien selvittämiseen ja toimivien ratkaisujen rakentamiseen.",
