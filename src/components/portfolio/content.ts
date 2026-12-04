@@ -154,17 +154,9 @@ export const timeline = [
 
 export const projects = [
   {
-    title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
-    kind: "Tekoälyprojekti · Python · OpenAI",
-    text: "Entä jos yrityksen dokumentaatiolta voisi kysyä vastauksia kuin työkaverilta? Rakensin itsenäisesti AI-agentin, joka hakee vastaukset yrityksen omista dokumenteista.",
-    tags: ["Python", "FastAPI", "LangChain", "OpenAI API", "RAG"],
-    href: null,
-    detailHref: "/ai-agentti",
-  },
-  {
     title: "Kindgarden World",
     kind: "Selainpeli · React · Vite",
-    text: "Voiko joulukalenteri saada ihmisen tekemään pieniä hyviä tekoja? Suunnittelin ja julkaisin kuukaudessa pelin, jossa jokainen hyvä teko tuo talviseen puutarhaan uuden palan valoa. Tekoäly auttoi rakentamisessa, mutta ideat ja päätökset olivat omiani.",
+    text: "Entä jos joulukalenterin luukut avaisivatkin hyvän mielen tekoja? Kindgarden World on pieni maailma, joka kasvaa jokaisesta hyvästä teosta. Suunnittelin pelin ideasta käyttökokemukseen ja vein sen julkaisuun kuukaudessa tekoälyä rakennuskumppanina hyödyntäen.",
     tags: ["React", "Vite", "TypeScript", "PWA"],
     href: "https://kindgardenworld.com",
     detailHref: "/kindgarden",
@@ -176,6 +168,14 @@ export const projects = [
     tags: ["Flutter", "Dart"],
     href: null,
     detailHref: "/revansklubben",
+  },
+  {
+    title: "AI-asiakas\u00ADpalvelu\u00ADagentti",
+    kind: "Tekoälyprojekti · Python · OpenAI",
+    text: "Entä jos yrityksen asiakkaat voisivat saada vastaukset yleisimpiin kysymyksiinsä heti, ilman odottelua? Rakensin itsenäisesti AI-agentin, joka hakee vastaukset yrityksen omista dokumenteista ja FAQ-tiedoista.",
+    tags: ["Python", "FastAPI", "LangChain", "OpenAI API", "RAG"],
+    href: null,
+    detailHref: "/ai-agentti",
   },
   {
     title: "WOW! Siivous",
@@ -275,8 +275,8 @@ export const kindgarden = {
         text: "Poistin tehtävät, jotka olettavat jotain pelaajasta tai voivat herättää ikäviä tunteita. Tilalle kiitollisuutta ja pieniä, helppoja tekoja.",
       },
       {
-        title: "Kasvokkain, ei etänä",
-        text: "Peli ohjaa tekemään hyvää oikeille ihmisille, ei ruudun kautta.",
+        title: "Peli, joka kutsuu ulos ruudusta",
+        text: "Peli kannustaa tekemään hyvää oikeassa maailmassa.",
       },
       {
         title: "Myös yksin pelaavalle",
@@ -284,11 +284,11 @@ export const kindgarden = {
       },
       {
         title: "Itselle kuuluu myös hyvää",
-        text: "Joulun alla kalenteri ohjaa pysähtymään: talvipäivänseisauksena ulos valoon, aatonaattona karsimaan tehtävälistaa, jouluaattona antamaan keskeneräisen odottaa.",
+        text: "Joulun lähestyessä kalenteri muistuttaa pysähtymään ja olemaan lempeä myös itselleen. Kaikkea ei tarvitse ehtiä, eikä kaiken tarvitse olla valmista. Joskus tärkein hyvä teko on antaa itselleen lupa hengähtää.",
       },
       {
-        title: "Yllätys suojataan",
-        text: "Valmista puutarhaa ei näy missään ennen kuin pelaaja on sen ansainnut. Automaattinen testi estää sen vuotamisen.",
+        title: "Yllätys säilyy loppuun asti",
+        text: "Puutarhan lopullinen ilme paljastuu vasta oikealla hetkellä. Automaattinen testi varmistaa, ettei yllätys paljastu etukäteen.",
       },
     ],
   },
@@ -303,7 +303,7 @@ export const kindgarden = {
         "Vaihtoehdot ja suunnitelmat päätösten tueksi",
       ],
       ["Tehtävien lopullinen valinta ja kieliasu", "Sisältöluonnokset ja käännökset"],
-      ["Kuvien ideointi ja valinta", "Kuvien tuottaminen (Gemini, ChatGPT, Lovable)"],
+      ["Kuvien ideointi ja valinta", "Kuvien tuottaminen (Gemini, Lovable)"],
       [
         "Testaus puhelimilla, vikojen löytäminen",
         "Koodi, automaattiset testit ja julkaisut (Claude Code)",
