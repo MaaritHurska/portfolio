@@ -1,4 +1,4 @@
-// Building blocks shared by the project detail pages (/kindgarden, /revansklubben).
+// Building blocks shared by the project detail pages and the /minusta page.
 // Copy comes in as props from content.ts; these components only render it.
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight } from "lucide-react";
@@ -14,7 +14,15 @@ import { Em, PillLink, SectionHeading, SectionNumber, container } from "./sectio
 type ExternalLink = { label: string; href: string };
 
 /** Wraps a detail page: header, main content and the shared noscript/cursor setup. */
-export function DetailPage({ back, children }: { back: string; children: ReactNode }) {
+export function DetailPage({
+  back,
+  backHash,
+  children,
+}: {
+  back: string;
+  backHash?: string | undefined;
+  children: ReactNode;
+}) {
   return (
     <div className="min-h-screen overflow-x-clip bg-background">
       <noscript>
@@ -25,22 +33,30 @@ export function DetailPage({ back, children }: { back: string; children: ReactNo
         />
       </noscript>
       <CursorGlow />
-      <DetailHeader back={back} />
+      <DetailHeader back={back} backHash={backHash} />
       {children}
     </div>
   );
 }
 
-export function BackLink({ label, className }: { label: string; className?: string }) {
+export function BackLink({
+  label,
+  // Project pages are opened from the projects section; pass "" for the top of the home page.
+  hash = "projektit",
+  className,
+}: {
+  label: string;
+  hash?: string | undefined;
+  className?: string;
+}) {
   return (
-    // Back to the projects section, where every project page is opened from.
-    <Link to="/" hash="projektit" className={cn("link-underline text-sm font-medium", className)}>
+    <Link to="/" hash={hash} className={cn("link-underline text-sm font-medium", className)}>
       {label}
     </Link>
   );
 }
 
-function DetailHeader({ back }: { back: string }) {
+function DetailHeader({ back, backHash }: { back: string; backHash?: string | undefined }) {
   return (
     <header className="nav-drop sticky top-0 z-40 bg-background/80 backdrop-blur-md">
       <div className={cn(container, "flex h-16 items-center justify-between gap-4")}>
@@ -57,7 +73,7 @@ function DetailHeader({ back }: { back: string }) {
             {homeHero.lastName}
           </span>
         </Link>
-        <BackLink label={back} className="hidden sm:inline" />
+        <BackLink label={back} hash={backHash} className="hidden sm:inline" />
         <Link
           to="/"
           hash="yhteys"
@@ -356,7 +372,15 @@ export function DetailReflection({
 }
 
 /** Closing band: an optional external call to action and the back link. */
-export function DetailFooter({ cta, back }: { cta?: ExternalLink; back: string }) {
+export function DetailFooter({
+  cta,
+  back,
+  backHash,
+}: {
+  cta?: ExternalLink;
+  back: string;
+  backHash?: string | undefined;
+}) {
   return (
     <div>
       <Wave className="-mb-px text-card" />
@@ -372,7 +396,7 @@ export function DetailFooter({ cta, back }: { cta?: ExternalLink; back: string }
               {cta.label} <ArrowUpRight className="size-4" aria-hidden="true" />
             </PillLink>
           ) : null}
-          <BackLink label={back} className="text-base" />
+          <BackLink label={back} hash={backHash} className="text-base" />
         </div>
         <footer
           className={cn(container, "border-t border-border py-6 text-sm text-muted-foreground")}

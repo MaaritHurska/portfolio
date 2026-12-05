@@ -75,6 +75,17 @@ export function SectionHeading({
   );
 }
 
+type PillTone = "peach" | "ghost-teal" | "ghost";
+
+function pillClass(tone: PillTone) {
+  return cn(
+    "inline-flex items-center justify-center gap-2 rounded-full border-2 px-7 py-3 text-base font-medium transition-[transform,background-color] duration-300 hover:-translate-y-0.5",
+    tone === "peach" && "border-peach bg-peach text-accent-foreground shadow-soft",
+    tone === "ghost-teal" && "border-sage text-forest hover:bg-sage/20",
+    tone === "ghost" && "border-foreground/25 text-foreground hover:bg-foreground/5",
+  );
+}
+
 export function PillLink({
   href,
   tone,
@@ -82,7 +93,7 @@ export function PillLink({
   external = false,
 }: {
   href: string;
-  tone: "peach" | "ghost-teal" | "ghost";
+  tone: PillTone;
   children: ReactNode;
   external?: boolean;
 }) {
@@ -90,12 +101,7 @@ export function PillLink({
     <a
       href={href}
       {...(external ? { target: "_blank", rel: "noreferrer" } : {})}
-      className={cn(
-        "inline-flex items-center justify-center gap-2 rounded-full border-2 px-7 py-3 text-base font-medium transition-[transform,background-color] duration-300 hover:-translate-y-0.5",
-        tone === "peach" && "border-peach bg-peach text-accent-foreground shadow-soft",
-        tone === "ghost-teal" && "border-sage text-forest hover:bg-sage/20",
-        tone === "ghost" && "border-foreground/25 text-foreground hover:bg-foreground/5",
-      )}
+      className={pillClass(tone)}
     >
       {children}
     </a>
@@ -170,9 +176,9 @@ export function Hero() {
             <PillLink href="#projektit" tone="peach">
               {hero.primaryCta}
             </PillLink>
-            <PillLink href="#minusta" tone="ghost-teal">
+            <Link to="/minusta" className={pillClass("ghost-teal")}>
               {hero.secondaryCta}
-            </PillLink>
+            </Link>
           </div>
         </div>
       </div>

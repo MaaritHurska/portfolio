@@ -654,3 +654,89 @@ export const aiAgentti = {
     { value: "∞", label: "yhteensopivuusongelmaa ratkottu" },
   ],
 } as const;
+
+// Personal story page: /minusta (the professional introduction stays on the home page)
+export const minusta = {
+  meta: {
+    title: "Minusta — Maarit Hurskainen",
+    description: "Uteliaisuus vei lopulta koodin äärelle.",
+  },
+  back: "← Takaisin",
+  label: "Minusta",
+  title: "Uteliaisuus vei lopulta *koodin äärelle*",
+  intro: {
+    lead: "Olen luova ongelmanratkaisija, jota kiinnostavat teknologia, tekoäly ja liiketoiminnan kehittäminen. Haluan ymmärtää, miten asiat toimivat ja miten niistä voisi tehdä parempia. Minua innostaa mahdollisuus rakentaa teknologian avulla ratkaisuja, joista on oikeasti hyötyä ihmisille ja liiketoiminnalle.",
+    paragraphs: [
+      "Nuorena en vielä tiennyt, mihin suuntaan haluaisin kulkea, mutta uteliaisuus ja halu oppia uutta ovat kulkeneet mukanani aina.",
+      "Ensimmäiset työelämäkokemukseni sain jo 14-vuotiaana Kustannusosakeyhtiö Otavan ostoreskontrassa. Autoin tositteiden arkistoinnissa ja siirtämisessä paperilta sähköiseen muotoon. En silloin arvannut, että löytäisin vuosia myöhemmin uudelleen teknologian pariin.",
+    ],
+  },
+  path: {
+    title: "Polku kohti *teknologiaa*",
+    // highlight marks the turning point.
+    steps: [
+      {
+        text: "Ennen teknologia-alaa ehdin kokeilla monenlaisia töitä ja kouluttautua eri aloille. Lentoaseman siivoustehtävistä siirryin McDonald'siin, jossa etenin henkilökunnan kouluttajaksi. Kasvit ja kukat veivät minut puutarha-alan opintoihin, ja valmistumisen jälkeen vietin viisi vuotta kukkakaupassa vastaten itsenäisesti liikkeen päivittäisestä toiminnasta. Näissä tehtävissä korostuivat ihmisten kohtaaminen, luovuus ja vastuun kantaminen.",
+        highlight: false,
+      },
+      {
+        text: "Myöhemmin kouluttauduin merkonomiksi ja siirryin taloushallinnon ja hallinnon tehtäviin Aalto-yliopistoon ja Itä-Suomen yliopiston harjoittelukouluun. Niistä sain kokemusta järjestelmällisestä työskentelystä, tarkkuudesta ja erilaisten kokonaisuuksien hallinnasta.",
+        highlight: false,
+      },
+      {
+        text: "Seuraavaksi hyppäsin yrittäjäksi ja toimin valmentajana sekä tapahtumajärjestäjänä reilun viiden vuoden ajan. Kouluttauduin myös NLP-valmentajaksi (neurolingvistinen ohjelmointi), mikä syvensi ymmärrystäni ihmisten ajattelumalleista, vuorovaikutuksesta ja siitä, miten uusia toimintatapoja opitaan. Yrittäjyydessä pääsin yhdistämään luovuuden, ihmisten kanssa työskentelyn ja omien ideoiden viemisen käytäntöön.",
+        highlight: false,
+      },
+      {
+        text: "Kun yrittäjyys hiljeni korona-aikana, pysähdyin miettimään tulevaa suuntaa. Melkein vahingossa aloittamani Aalto-yliopiston sovelluskehityskurssi avasi uuden oven. Koodaamisessa kohtasivat luovuus, ongelmanratkaisu, jatkuva oppiminen ja mahdollisuus rakentaa ideoista jotain konkreettista. Jokin loksahti paikalleen. Ensimmäistä kertaa pitkään aikaan tuntui, etten etsi enää uutta suuntaa, vaan olin löytänyt omani.",
+        highlight: true,
+      },
+      {
+        text: "Hakeuduin Riverian *Minustako koodaaja?* -koulutukseen ja jatkoin sen jälkeen ICT-perustutkintoon. Innostus kasvoi tekemisen myötä. Tammikuussa 2027 jatkan opintojani OAMKin *AI liike-elämässä* -koulutusohjelmassa.",
+        highlight: false,
+      },
+    ],
+  },
+  team: {
+    title: "Mitä tuon *tiimiin*",
+    intro:
+      "Aiemmat työvaiheeni asiakaspalvelussa, hallinnossa ja yrittäjänä eivät ole irrallisia palasia, vaan ne määrittävät tapani tehdä kehitystyötä:",
+    items: [
+      {
+        label: "Liiketoiminta- ja asiakasymmärrystä",
+        text: "Hahmotan, miksi ja kenelle ratkaisua rakennetaan – en tee tekniikkaa vain tekniikan vuoksi.",
+      },
+      {
+        label: "Oma-aloitteisuutta ja vastuunkantoa",
+        text: "Yrittäjätaustan ansiosta tartun asioihin itsenäisesti, pidän langat käsissä ja vien tehtävät maaliin.",
+      },
+      {
+        label: "Vuorovaikutusta ja ongelmanratkaisua",
+        text: "Toimin sujuvasti sekä tiimin sisällä että asiakasrajapinnassa ja etsin rakentavia tapoja edetä myös uusissa tilanteissa.",
+      },
+    ],
+    closing:
+      "Nyt tiedän olevani oikealla alalla. En etsi enää uutta suuntaa, vaan haluan syventää osaamistani, kasvaa tiimin mukana ja nähdä, mihin kaikkeen tällä tiellä voin päästä.",
+  },
+  hobbies: {
+    title: "Vähän muutakin *kuin koodia*",
+    items: [
+      {
+        label: "Shakki",
+        text: "Pelaan aktiivisesti Chess.comissa. Shakissa kiehtovat strateginen ajattelu, ennakointi ja muuttuvien tilanteiden ratkaiseminen.",
+      },
+      {
+        label: "Akryylimaalaus",
+        text: "Maalaan akryyliväreillä. Luovuus ja tekniikka kulkevat minulla rinnakkain niin maalatessa kuin koodatessa.",
+      },
+      {
+        label: "Arki",
+        text: "Perheeseeni kuuluvat puoliso, kaksi lasta ja belgianpaimenkoira. He pitävät sopivasti kiinni myös muussa elämässä.",
+      },
+    ],
+  },
+  paintings: [
+    { src: "/norsu.jpg", alt: "Akryylivärimaalaus elefantista", width: 1400, height: 1050 },
+    { src: "/meri.jpg", alt: "Akryylivärimaalaus meriaiheesta", width: 1200, height: 879 },
+  ],
+} as const;
